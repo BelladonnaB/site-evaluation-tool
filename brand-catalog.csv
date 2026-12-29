@@ -1,0 +1,116 @@
+﻿brand_id,name_zh,name_en,category,japanese_origin_priority,recognition_priority,aliases
+b1,2nd STREET,第二街,服飾／二手,1,85,2nd street|セカンドストリート|二手街
+b2,3COINS,3COINS,生活雜貨,1,80,3 coins|スリーコインズ
+b3,100 LIFE,100 LIFE,生活雜貨,0,30,
+b4,ABC-MART GRAND STAGE,ABC-MART GRAND STAGE,鞋包／運動,1,88,abc grand|grand stage
+b5,ABC-MART,ABC-MART,鞋包／運動,1,95,abc mart|abcmart
+b6,adidas,愛迪達,鞋包／運動,0,92,adidas|阿迪達斯
+b7,阿卡將本舖,Akachan Honpo,親子／娛樂,1,85,阿卡將|アカチャンホンポ|akachan
+b8,ASICS,亞瑟士,鞋包／運動,1,88,asics|亞瑟士
+b9,city'super,city'super,超市／食品,0,75,city super|citysuper
+b10,CoCo壹番屋,CoCo Ichibanya,餐廳／咖啡,1,82,coco咖哩|咖哩壹番屋|coco curry
+b11,DAISO,大創,生活雜貨,1,98,大創百貨|ダイソー|daiso
+b12,DECO HOME,DECO HOME,家具／家居,1,89,decohome|デコホーム
+b13,DON DON DONKI,唐吉訶德,超市／食品,1,98,donki|don don donki|ドン・キホーテ
+b14,EDWIN,EDWIN,服飾／二手,1,78,edwin|エドウイン
+b15,FILA,FILA,鞋包／運動,0,72,fila
+b16,TGI FRIDAYS,星期五餐廳,餐廳／咖啡,0,70,fridays|tgi
+b17,Game休閒館,Game,3C／書店,0,45,game 休閒館
+b18,GLOBAL WORK,GLOBAL WORK,服飾／二手,1,78,globalwork|グローバルワーク
+b19,GU,GU,服飾／二手,1,98,ジーユー
+b20,hoi! 好好生活,hoi!,家具／家居,0,60,hoi|好生活|好好生活
+b21,HOLA 特力和樂,HOLA,家具／家居,0,88,特力和樂|hola
+b22,IKEA,宜家家居,家具／家居,0,98,ikea|宜家
+b23,JINS,JINS,眼鏡／藥妝,1,94,jins|睛姿
+b24,KidZania,KidZania,親子／娛樂,0,65,kidzania
+b25,LEGO,樂高,親子／娛樂,0,90,lego|樂高
+b26,NIKE,耐吉,鞋包／運動,0,96,nike|耐吉
+b27,LOPIA,樂比亞,超市／食品,1,95,lopia|ロピア|樂比亞
+b28,路易莎咖啡,Louisa Coffee,餐廳／咖啡,0,75,路易莎|louisa
+b29,LOWRYS FARM,LOWRYS FARM,服飾／二手,1,80,lowrys farm|ローリーズファーム
+b30,麥當勞,McDonald's,餐廳／咖啡,0,98,mcdonalds|麥當勞|mcdonald
+b31,Mister Donut,Mister Donut,餐廳／咖啡,0,85,mister donut|甜甜圈|ミスタードーナツ
+b32,MIZUNO,美津濃,鞋包／運動,1,85,mizuno|美津濃
+b33,Mo-Mo-Paradise,Mo-Mo-Paradise,餐廳／咖啡,1,80,momo paradise|mo mo paradise
+b34,mont-bell,mont-bell,鞋包／運動,1,80,montbell|モンベル
+b35,摩斯漢堡,MOS BURGER,餐廳／咖啡,1,92,mos|mos burger|摩斯
+b36,無印良品,MUJI,家具／家居,1,100,無印|muji|無印良品
+b37,NET,NET,服飾／二手,0,88,net
+b38,niko and ...,niko and ...,服飾／二手,1,92,niko and|nikoand|ニコアンド
+b39,宜得利家居,NITORI,家具／家居,1,100,宜得利|nitori|ニトリ
+b40,OWNDAYS,OWNDAYS,眼鏡／藥妝,1,90,owndays|恩戴適
+b41,PUMA,PUMA,鞋包／運動,0,85,puma|彪馬
+b42,RIM BY JINS,RIM BY JINS,眼鏡／藥妝,1,76,rim by jims|rim by jins
+b43,嵜本高級生吐司,SAKImoto,餐廳／咖啡,1,65,嵜本|sakimoto|生吐司
+b44,Seria,Seria,生活雜貨,1,80,seria|百均|セリア
+b45,SKECHERS,斯凱奇,鞋包／運動,0,85,skechers|斯凱奇
+b46,SONY,索尼,3C／書店,1,95,sony|索尼
+b47,studio CLIP,studio CLIP,生活雜貨,1,76,studio clip|スタディオクリップ
+b48,SUBWAY,SUBWAY,餐廳／咖啡,0,78,subway|潛艇堡
+b49,すき家,SUKIYA,餐廳／咖啡,1,92,sukiya|食其家|すき家
+b50,UNIQLO,優衣庫,服飾／二手,1,100,uniqlo|優衣庫|ユニクロ
+b51,彌生軒,YAYOI,餐廳／咖啡,1,84,yayoi|やよい軒
+b52,ZARA,ZARA,服飾／二手,0,90,zara
+b53,一蘭拉麵,ICHIRAN,餐廳／咖啡,1,96,一蘭|ichiran
+b54,一風堂,IPPUDO,餐廳／咖啡,1,90,ippudo|一風堂拉麵
+b55,三友藥妝,Tomod's,眼鏡／藥妝,1,82,tomods|tomod's|三友
+b56,三商巧福,Mercuries Beef Noodle,餐廳／咖啡,0,65,三商巧福
+b57,丸龜製麵,MARUGAME,餐廳／咖啡,1,94,丸龜|丸亀製麺|marugame
+b58,京都勝牛,Kyoto Katsugyu,餐廳／咖啡,1,82,勝牛|katsugyu
+b59,勝博殿,Saboten,餐廳／咖啡,1,87,saboten|さぼてん
+b60,北村豆腐家,北村豆腐家,餐廳／咖啡,0,55,北村豆腐
+b61,The North Face,北面,鞋包／運動,0,90,the north face|北臉|tnf
+b62,原燒,O-NiKU,餐廳／咖啡,0,60,
+b63,古拉爵,Café Grazie,餐廳／咖啡,1,65,grazie|義式屋古拉爵
+b64,台隆手創館,HANDS,生活雜貨,1,85,台隆|hands|東急手創館
+b65,合點壽司,GATTEN SUSHI,餐廳／咖啡,1,85,合点寿司|合點|gatten
+b66,吉野家,YOSHINOYA,餐廳／咖啡,1,94,yoshinoya
+b67,咖樂迪,KALDI,超市／食品,1,86,kaldi|咖樂迪咖啡農場
+b68,品田牧場,Pintian,餐廳／咖啡,0,60,
+b69,壽司郎,SUSHIRO,餐廳／咖啡,1,98,sushiro|スシロー|寿司郎
+b70,大全聯,大全聯,超市／食品,0,85,大全聯|大潤發
+b71,大戶屋,OOTOYA,餐廳／咖啡,1,88,ootoya|大戶|大戸屋
+b72,太陽蕃茄拉麵,Taiyo no Tomato Men,餐廳／咖啡,1,67,太陽麵|太陽番茄拉麵
+b73,威秀影城,VIESHOW,親子／娛樂,0,90,威秀|vieshow|vie show
+b74,客美多咖啡,Komeda's Coffee,餐廳／咖啡,1,89,komeda|客美多|コメダ
+b75,山頭火拉麵,SANTOUKA,餐廳／咖啡,1,82,山頭火|santouka
+b76,愛買,a.mart,超市／食品,0,85,amart|a mart
+b77,星巴克,STARBUCKS,餐廳／咖啡,0,98,starbucks|星巴克
+b78,札幌藥妝,SAPPORO DRUG STORE,眼鏡／藥妝,1,85,札幌|satsudora|サツドラ
+b79,杏子豬排,ANZU,餐廳／咖啡,1,80,anzu|杏子
+b80,松屋,MATSUYA,餐廳／咖啡,1,88,matsuya
+b81,松本清,Matsumoto Kiyoshi,眼鏡／藥妝,1,95,matsukiyo|松本清|マツモトキヨシ
+b82,果然匯,Fruitful Food,餐廳／咖啡,0,60,
+b83,海底撈,Haidilao,餐廳／咖啡,0,90,haidilao
+b84,涮乃葉,SYABU-YO,餐廳／咖啡,1,90,syabu yo|しゃぶ葉|shabu yo
+b85,添好運,Tim Ho Wan,餐廳／咖啡,0,80,tim ho wan
+b86,湯姆熊,Tom's World,親子／娛樂,0,78,toms world|tom's world
+b87,溫野菜,On-Yasai,餐廳／咖啡,1,78,onyasai|温野菜
+b88,濱壽司,HAMA-SUSHI,餐廳／咖啡,1,91,濱壽司|はま寿司|hamasushi|hama sushi
+b89,燒肉LIKE,Yakiniku LIKE,餐廳／咖啡,1,85,燒肉like|yakiniku like
+b90,爭鮮,SUSHI EXPRESS,餐廳／咖啡,0,88,sushi express
+b91,牛角,GYU-KAKU,餐廳／咖啡,1,88,gyukaku|gyu kaku
+b92,特力屋,TLW,家具／家居,0,85,特力|tlw
+b93,瓦城,THAI TOWN,餐廳／咖啡,0,80,thai town
+b94,眼鏡市場,MEGANE ICHIBA,眼鏡／藥妝,1,83,megane ichiba|眼鏡市場
+b95,老乾杯,Kanpai Classic,餐廳／咖啡,0,75,kanpai classic
+b96,老子鍋,LAOZI HOT POT,餐廳／咖啡,0,40,laozi hot pot
+b97,聚 北海道鍋物,聚,餐廳／咖啡,0,70,聚北海道鍋物
+b98,胡椒廚房,Pepper Lunch,餐廳／咖啡,1,84,pepper lunch|胡椒
+b99,花月嵐,Kagetsu Arashi,餐廳／咖啡,1,80,kagetsu|花月嵐拉麵
+b100,莫凡彼,Mövenpick Café,餐廳／咖啡,0,65,movenpick|莫凡彼
+b101,萬家福,萬家福,超市／食品,0,58,
+b102,薩莉亞,SAIZERIYA,餐廳／咖啡,1,86,薩利亞|saizeriya|サイゼリヤ
+b103,藍屋,AIYA,餐廳／咖啡,1,65,aiya|あいや
+b104,藏壽司,KURA SUSHI,餐廳／咖啡,1,98,kura|藏寿司|くら寿司|kura sushi
+b105,詩肯柚木,SCAN-LIVING,家具／家居,0,75,詩肯|scan living|scanteak
+b106,誠品,eslite,3C／書店,0,93,eslite|誠品書店
+b107,迪卡儂,DECATHLON,鞋包／運動,0,90,迪卡農|decathlon
+b108,金色三麥,SUNMAI,餐廳／咖啡,0,70,sunmai
+b109,饗泰多,SIAM MORE,餐廳／咖啡,0,68,響泰多|siam more
+b110,饗食天堂,Eatogether,餐廳／咖啡,0,80,eatogether
+b111,馬辣,Mala Hot Pot,餐廳／咖啡,0,70,mala
+b112,鳥貴族,TORIKIZOKU,餐廳／咖啡,1,89,torikizoku
+b113,麵屋一燈,MENYA ITTO,餐廳／咖啡,1,85,menya itto|一燈
+b114,黑毛屋本家,Kurogeya,餐廳／咖啡,0,70,黑毛屋|kurogeya
+b115,默爾義大利餐廳,MORE Pasta Pizza,餐廳／咖啡,0,50,默爾|more pasta pizza
