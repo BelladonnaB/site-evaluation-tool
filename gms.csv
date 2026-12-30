@@ -1,0 +1,22 @@
+﻿id,brand,name,lat,lng,store_code,location_store_code,location_mall_id,rank,rank_total,rank_period,rank_source,logo,address,source,coordinate_note
+ikea-neihu,IKEA,IKEA 內湖店,25.06095,121.57798,,,,,,,,logos/b22-ikea.webp,台北市內湖區舊宗路一段128號,https://www.ikea.com.tw/zh/store/index | https://mapcarta.com/W221635768,OSM 地標（© OpenStreetMap contributors）
+ikea-xindian,IKEA,IKEA 新店店,24.97216,121.531,,,,,,,,logos/b22-ikea.webp,新北市新店區中央路159號,https://www.ikea.com.tw/zh/store/index | https://mapcarta.com/N6501362381,OSM 地標（© OpenStreetMap contributors）
+ikea-arena,IKEA,IKEA 台北城市店－小巨蛋,25.0525900,121.5480800,,,,,,,,logos/b22-ikea.webp,台北市松山區敦化北路100號B1,"https://www.ikea.com.tw/zh/store/index | https://tw.geoview.info/ru_xi_jiu_dian,20155814556w",同地址茹曦酒店建物代表點（OSM；© OpenStreetMap contributors），非 IKEA 獨立入口
+ikea-xinzhuang,IKEA,IKEA 新莊店,25.0414331,121.4652939,,,,,,,,logos/b22-ikea.webp,新北市新莊區中正路1號,https://www.ikea.com.tw/zh/store/index | https://www.wikidata.org/wiki/Q137524896,Wikidata 地標座標，店名地址由 IKEA 官網核對
+ikea-taoyuan,IKEA,IKEA 桃園店,25.01322,121.21742,,,,,,,,logos/b22-ikea.webp,桃園市中壢區高鐵站前東路一段1號,https://www.ikea.com.tw/zh/store/index | https://mapcarta.com/zt/W823329786,OSM 地標（© OpenStreetMap contributors）
+ikea-taichung,IKEA,IKEA 台中店,24.1470400,120.6429100,,,,,,,,logos/b22-ikea.webp,台中市南屯區向上路二段168號,https://www.ikea.com.tw/zh/store/index | https://data.bluezz.tw/c.php?id=36808,臺灣觀光資訊資料庫轉載座標
+ikea-chiayi,IKEA,IKEA 嘉義城市店,,,,4021,,,,,,logos/b22-ikea.webp,嘉義市西區博愛路二段281號,https://www.ikea.com.tw/zh/store/index | https://www.ikea.com.tw/zh/store/chiayicityshop/info,同棟既存店／商場代表點，非精確入口
+ikea-kaohsiung,IKEA,IKEA 高雄店,22.60571,120.30393,,,,,,,,logos/b22-ikea.webp,高雄市前鎮區中華五路1201號,https://www.ikea.com.tw/zh/store/index | https://mapcarta.com/W94058894,OSM 地標（© OpenStreetMap contributors）
+ikea-tainan,IKEA,IKEA 台南店,,,,,tsmall,,,,,logos/b22-ikea.webp,南紡購物中心A2館B1,https://www.ikea.com.tw/zh/store/index | https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8848908&sms=9748,同棟既存店／商場代表點，非精確入口
+wan-4077,萬家福,萬家福 南投店,,,4077,4077,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4038,萬家福,萬家福 台中西屯店,,,4038,4038,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4701,萬家福,萬家福 桂林店,,,4701,4701,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4702,萬家福,萬家福 重慶店,,,4702,4702,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4068,萬家福,萬家福 彰化店,,,4068,4068,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4013,萬家福,萬家福 林口店,,,4013,4013,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4018,萬家福,萬家福 淡水店,,,4018,4018,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4033,萬家福,萬家福 重新店,,,4033,4033,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4083,萬家福,萬家福 桃園八德店,,,4083,4083,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4084,萬家福,萬家福 苗栗店,,,4084,4084,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4053,萬家福,萬家福 雲林斗六店,,,4053,4053,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
+wan-4039,萬家福,萬家福 高雄新楠店,,,4039,4039,,,,,,,,現有 stores.csv 的店號／日文店名對應,與既存店共構的代表點；排名待核實
