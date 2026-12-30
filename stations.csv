@@ -1,527 +1,527 @@
 ﻿station_id,system,name,name_ja,line_name,group_key,region,lat,lng,daily_total,period,source,note
-HSR-01,高鐵,南港站,南港駅,,南港駅,台北市,25.05222,121.60639,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標參考維基百科，正式使用前核對。
-HSR-02,高鐵,台北站,台北駅,,台北駅,台北市,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-03,高鐵,板橋站,板橋駅,,板橋駅,新北市,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-04,高鐵,桃園站,桃園駅,,高鉄桃園駅,桃園市,25.015,121.21444,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標參考維基百科，正式使用前核對。
-HSR-05,高鐵,新竹站,新竹駅,,高鉄新竹駅,新竹縣,24.81028,121.04333,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標參考維基百科，正式使用前核對。
-HSR-06,高鐵,苗栗站,,,,苗栗縣,24.60600611,120.82526611,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標參考維基百科，正式使用前核對。
-HSR-07,高鐵,台中站,台中駅,,高鉄台中駅,台中市,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-08,高鐵,彰化站,,,,彰化縣,23.87394389,120.57463889,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標參考維基百科，正式使用前核對。
-HSR-09,高鐵,雲林站,,,,雲林縣,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-10,高鐵,嘉義站,,,,嘉義縣,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-11,高鐵,台南站,,,,台南市,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-HSR-12,高鐵,左營站,左營駅,,左営駅,高雄市,,,,,,站名來源：台灣高鐵 https://www.thsrc.com.tw/ArticleContent/743c51ac-124d-4b1a-a57b-1fd820848032；座標待核對。
-TRA-001,台鐵,基隆站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-002,台鐵,三坑站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-003,台鐵,七堵站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-004,台鐵,百福站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-005,台鐵,八堵站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-006,台鐵,暖暖站,,,,基隆市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-007,台鐵,五堵站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-008,台鐵,汐止站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-009,台鐵,汐科站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-010,台鐵,板橋站,板橋駅,,板橋駅,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-011,台鐵,浮洲站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-012,台鐵,樹林站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-013,台鐵,南樹林站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-014,台鐵,山佳站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-015,台鐵,鶯歌站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-016,台鐵,鳳鳴站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-017,台鐵,四腳亭站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-018,台鐵,瑞芳站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-019,台鐵,猴硐站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-020,台鐵,三貂嶺站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-021,台鐵,牡丹站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-022,台鐵,雙溪站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-023,台鐵,貢寮站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-024,台鐵,福隆站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-025,台鐵,海科館站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-026,台鐵,八斗子站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-027,台鐵,大華站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-028,台鐵,十分站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-029,台鐵,望古站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-030,台鐵,嶺腳站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-031,台鐵,平溪站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-032,台鐵,菁桐站,,,,新北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-033,台鐵,南港站,南港駅,,南港駅,台北市,25.05222,121.60639,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標參考維基百科南港車站，正式使用前核對。
-TRA-034,台鐵,松山站,松山駅,,松山駅,台北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-035,台鐵,臺北站,台北駅,,台北駅,台北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-036,台鐵,萬華站,,,,台北市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-037,台鐵,桃園站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-038,台鐵,內壢站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-039,台鐵,中壢站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-040,台鐵,平鎮站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-041,台鐵,埔心站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-042,台鐵,楊梅站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-043,台鐵,富岡站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-044,台鐵,新富站,,,,桃園市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-045,台鐵,北湖站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-046,台鐵,湖口站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-047,台鐵,新豐站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-048,台鐵,竹北站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-049,台鐵,北新竹站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-050,台鐵,新竹站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-051,台鐵,三姓橋站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-052,台鐵,香山站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-053,台鐵,千甲站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-054,台鐵,新莊站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-055,台鐵,上員站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-056,台鐵,榮華站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-057,台鐵,竹東站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-058,台鐵,橫山站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-059,台鐵,九讚頭站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-060,台鐵,合興站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-061,台鐵,富貴站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-062,台鐵,內灣站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-063,台鐵,竹中站,,,,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-064,台鐵,六家站,六家駅,,高鉄新竹駅,新竹縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-065,台鐵,談文站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-066,台鐵,大山站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-067,台鐵,後龍站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-068,台鐵,龍港站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-069,台鐵,白沙屯站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-070,台鐵,新埔站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-071,台鐵,通霄站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-072,台鐵,苑裡站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-073,台鐵,崎頂站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-074,台鐵,竹南站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-075,台鐵,造橋站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-076,台鐵,豐富站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-077,台鐵,苗栗站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-078,台鐵,南勢站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-079,台鐵,銅鑼站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-080,台鐵,三義站,,,,苗栗縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-081,台鐵,日南站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-082,台鐵,大甲站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-083,台鐵,臺中港站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-084,台鐵,清水站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-085,台鐵,沙鹿站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-086,台鐵,龍井站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-087,台鐵,大肚站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-088,台鐵,泰安站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-089,台鐵,后里站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-090,台鐵,豐原站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-091,台鐵,栗林站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-092,台鐵,潭子站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-093,台鐵,頭家厝站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-094,台鐵,松竹站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-095,台鐵,太原站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-096,台鐵,精武站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-097,台鐵,臺中站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-098,台鐵,五權站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-099,台鐵,大慶站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-100,台鐵,烏日站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-101,台鐵,新烏日站,新烏日駅,,高鉄台中駅,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-102,台鐵,成功站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-103,台鐵,追分站,,,,台中市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-104,台鐵,彰化站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-105,台鐵,花壇站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-106,台鐵,大村站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-107,台鐵,員林站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-108,台鐵,永靖站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-109,台鐵,社頭站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-110,台鐵,田中站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-111,台鐵,二水站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-112,台鐵,源泉站,,,,彰化縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-113,台鐵,濁水站,,,,南投縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-114,台鐵,龍泉站,,,,南投縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-115,台鐵,集集站,,,,南投縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-116,台鐵,水里站,,,,南投縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-117,台鐵,車埕站,,,,南投縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-118,台鐵,林內站,,,,雲林縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-119,台鐵,石榴站,,,,雲林縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-120,台鐵,斗六站,,,,雲林縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-121,台鐵,斗南站,,,,雲林縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-122,台鐵,石龜站,,,,雲林縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-123,台鐵,大林站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-124,台鐵,民雄站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-125,台鐵,嘉北站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-126,台鐵,嘉義站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-127,台鐵,水上站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-128,台鐵,南靖站,,,,嘉義縣市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-129,台鐵,後壁站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-130,台鐵,新營站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-131,台鐵,柳營站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-132,台鐵,林鳳營站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-133,台鐵,隆田站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-134,台鐵,拔林站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-135,台鐵,善化站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-136,台鐵,南科站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-137,台鐵,新市站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-138,台鐵,永康站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-139,台鐵,大橋站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-140,台鐵,臺南站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-141,台鐵,保安站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-142,台鐵,仁德站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-143,台鐵,中洲站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-144,台鐵,長榮大學站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-145,台鐵,沙崙站,,,,台南市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-146,台鐵,大湖站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-147,台鐵,路竹站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-148,台鐵,岡山站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-149,台鐵,橋頭站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-150,台鐵,楠梓站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-151,台鐵,新左營站,新左營駅,,左営駅,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-152,台鐵,左營站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-153,台鐵,內惟站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-154,台鐵,美術館站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-155,台鐵,鼓山站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-156,台鐵,三塊厝站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-157,台鐵,高雄站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-158,台鐵,民族站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-159,台鐵,科工館站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-160,台鐵,正義站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-161,台鐵,鳳山站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-162,台鐵,後庄站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-163,台鐵,九曲堂站,,,,高雄市,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-164,台鐵,六塊厝站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-165,台鐵,屏東站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-166,台鐵,歸來站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-167,台鐵,麟洛站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-168,台鐵,西勢站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-169,台鐵,竹田站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-170,台鐵,潮州站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-171,台鐵,崁頂站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-172,台鐵,南州站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-173,台鐵,鎮安站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-174,台鐵,林邊站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-175,台鐵,佳冬站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-176,台鐵,東海站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-177,台鐵,枋寮站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-178,台鐵,加祿站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-179,台鐵,內獅站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-180,台鐵,枋山站,,,,屏東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-181,台鐵,池上站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-182,台鐵,海端站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-183,台鐵,關山站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-184,台鐵,瑞和站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-185,台鐵,瑞源站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-186,台鐵,鹿野站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-187,台鐵,山里站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-188,台鐵,臺東站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-189,台鐵,康樂站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-190,台鐵,知本站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-191,台鐵,太麻里站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-192,台鐵,金崙站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-193,台鐵,瀧溪站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-194,台鐵,大武站,,,,台東縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-195,台鐵,和平站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-196,台鐵,和仁站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-197,台鐵,崇德站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-198,台鐵,新城站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-199,台鐵,景美站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-200,台鐵,北埔站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-201,台鐵,花蓮站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-202,台鐵,吉安站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-203,台鐵,志學站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-204,台鐵,平和站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-205,台鐵,壽豐站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-206,台鐵,豐田站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-207,台鐵,林榮新光站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-208,台鐵,南平站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-209,台鐵,鳳林站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-210,台鐵,萬榮站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-211,台鐵,光復站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-212,台鐵,大富站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-213,台鐵,富源站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-214,台鐵,瑞穗站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-215,台鐵,三民站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-216,台鐵,玉里站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-217,台鐵,東里站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-218,台鐵,東竹站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-219,台鐵,富里站,,,,花蓮縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-220,台鐵,石城站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-221,台鐵,大里站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-222,台鐵,大溪站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-223,台鐵,龜山站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-224,台鐵,外澳站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-225,台鐵,頭城站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-226,台鐵,頂埔站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-227,台鐵,礁溪站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-228,台鐵,四城站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-229,台鐵,宜蘭站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-230,台鐵,二結站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-231,台鐵,中里站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-232,台鐵,羅東站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-233,台鐵,冬山站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-234,台鐵,永樂站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-235,台鐵,東澳站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-236,台鐵,南澳站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-237,台鐵,武塔站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-238,台鐵,漢本站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-239,台鐵,蘇澳新站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRA-240,台鐵,蘇澳站,,,,宜蘭縣,,,,,,站名來源：台鐵車站與周邊資訊 https://www.trc.com.tw/tra-tip-web/tip；座標待核對。
-TRTC-001,捷運,動物園站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-002,捷運,木柵站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-003,捷運,萬芳社區站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-004,捷運,萬芳醫院站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-005,捷運,辛亥站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-006,捷運,麟光站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-007,捷運,六張犁站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-008,捷運,科技大樓站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-009,捷運,大安站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-010,捷運,忠孝復興站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-011,捷運,南京復興站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-012,捷運,中山國中站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-013,捷運,松山機場站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-014,捷運,大直站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-015,捷運,劍南路站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-016,捷運,西湖站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-017,捷運,港墘站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-018,捷運,文德站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-019,捷運,內湖站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-020,捷運,大湖公園站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-021,捷運,葫洲站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-022,捷運,東湖站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-023,捷運,南港軟體園區站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-024,捷運,南港展覽館站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-025,捷運,廣慈/奉天宮站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-026,捷運,象山站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-027,捷運,台北101/世貿站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-028,捷運,信義安和站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-029,捷運,大安森林公園站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-030,捷運,東門站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-031,捷運,中正紀念堂站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-032,捷運,台大醫院站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-033,捷運,台北車站,台北駅,淡水信義線・板南線,台北駅,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-034,捷運,中山站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-035,捷運,雙連站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-036,捷運,民權西路站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-037,捷運,圓山站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-038,捷運,劍潭站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-039,捷運,士林站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-040,捷運,芝山站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-041,捷運,明德站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-042,捷運,石牌站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-043,捷運,唭哩岸站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-044,捷運,奇岩站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-045,捷運,北投站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-046,捷運,新北投站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-047,捷運,復興崗站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-048,捷運,忠義站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-049,捷運,關渡站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-050,捷運,景美站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-051,捷運,萬隆站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-052,捷運,公館站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-053,捷運,台電大樓站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-054,捷運,古亭站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-055,捷運,小南門站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-056,捷運,西門站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-057,捷運,北門站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-058,捷運,松江南京站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-059,捷運,台北小巨蛋站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-060,捷運,南京三民站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-061,捷運,松山站,松山駅,松山新店線,松山駅,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-062,捷運,忠孝新生站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-063,捷運,行天宮站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-064,捷運,中山國小站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-065,捷運,大橋頭站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-066,捷運,龍山寺站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-067,捷運,善導寺站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-068,捷運,忠孝敦化站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-069,捷運,國父紀念館站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-070,捷運,市政府站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-071,捷運,永春站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-072,捷運,後山埤站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-073,捷運,昆陽站,,,,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-074,捷運,南港站,南港駅,板南線,南港駅,台北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-075,捷運,竹圍站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-076,捷運,紅樹林站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-077,捷運,淡水站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-078,捷運,新店站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-079,捷運,新店區公所站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-080,捷運,七張站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-081,捷運,小碧潭站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-082,捷運,大坪林站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-083,捷運,南勢角站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-084,捷運,景安站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-085,捷運,永安市場站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-086,捷運,頂溪站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-087,捷運,台北橋站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-088,捷運,菜寮站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-089,捷運,三重站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-090,捷運,先嗇宮站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-091,捷運,頭前庄站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-092,捷運,新莊站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-093,捷運,輔大站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-094,捷運,丹鳳站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-095,捷運,迴龍站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-096,捷運,三重國小站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-097,捷運,三和國中站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-098,捷運,徐匯中學站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-099,捷運,三民高中站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-100,捷運,蘆洲站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-101,捷運,頂埔站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-102,捷運,永寧站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-103,捷運,土城站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-104,捷運,海山站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-105,捷運,亞東醫院站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-106,捷運,府中站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-107,捷運,板橋站,板橋駅,板南線,板橋駅,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-108,捷運,新埔站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-TRTC-109,捷運,江子翠站,,,,新北市,,,,,,站名來源：台北捷運官方票價查詢 https://web.metro.taipei/pages2026/WebStation/018/8（同名轉乘站合併）；座標待核對。
-NTMC-Y-001,捷運,大坪林站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-002,捷運,十四張站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-003,捷運,秀朗橋站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-004,捷運,景平站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-005,捷運,景安站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-006,捷運,中和站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-007,捷運,橋和站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-008,捷運,中原站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-009,捷運,板新站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-010,捷運,板橋站,板橋駅,環状線,板橋駅,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-011,捷運,新埔民生站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-012,捷運,頭前庄站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-013,捷運,幸福站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-Y-014,捷運,新北產業園區站,,,,新北市,,,,,,站名來源：新北捷運環狀線 https://www.ntmetro.com.tw/basic/?node=10138；座標待核對。
-NTMC-LB-001,捷運,頂埔站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-002,捷運,媽祖田站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-003,捷運,長壽山站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-004,捷運,橫溪站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-005,捷運,龍埔站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-006,捷運,三峽站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-007,捷運,臺北大學站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-008,捷運,鶯歌車站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-009,捷運,陶瓷老街站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-010,捷運,國華站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-011,捷運,永吉公園站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-LB-012,捷運,鶯桃福德站,,,,新北市,,,,,,站名來源：新北捷運三鶯線 https://www.ntmetro.com.tw/basic/?node=10164；座標待核對。
-NTMC-V-001,輕軌,紅樹林站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-002,輕軌,竿蓁林站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-003,輕軌,淡金鄧公站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-004,輕軌,淡江大學站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-005,輕軌,淡金北新站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-006,輕軌,新市一路站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-007,輕軌,淡水行政中心站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-008,輕軌,濱海義山站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-009,輕軌,濱海沙崙站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-010,輕軌,淡海新市鎮站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-011,輕軌,崁頂站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-012,輕軌,淡水漁人碼頭站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-013,輕軌,沙崙站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-V-014,輕軌,台北海洋大學站,,,,新北市,,,,,,站名來源：新北捷運淡海輕軌 https://www.ntmetro.com.tw/basic/?node=10136；座標待核對。
-NTMC-K-001,輕軌,雙城站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-002,輕軌,玫瑰中國城站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-003,輕軌,台北小城站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-004,輕軌,耕莘安康院區站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-005,輕軌,景文科大站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-006,輕軌,安康站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-007,輕軌,陽光運動公園站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-008,輕軌,新和國小站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-NTMC-K-009,輕軌,十四張站,,,,新北市,,,,,,站名來源：新北捷運安坑輕軌 https://www.ntmetro.com.tw/basic/?node=10137；座標待核對。
-TYMC-001,捷運,台北車站,台北駅,桃園機場捷運,台北駅,台北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-002,捷運,三重站,,,,新北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-003,捷運,新北產業園區站,,,,新北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-004,捷運,新莊副都心站,,,,新北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-005,捷運,泰山站,,,,新北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-006,捷運,泰山貴和站,,,,新北市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-007,捷運,體育大學站,,,,桃園／新北（待核對）,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-008,捷運,長庚醫院站,,,,桃園／新北（待核對）,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-009,捷運,林口站,,,,桃園／新北（待核對）,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-010,捷運,山鼻站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-011,捷運,坑口站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-012,捷運,機場第一航廈站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-013,捷運,機場第二航廈站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-014,捷運,機場旅館站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-015,捷運,大園站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-016,捷運,橫山站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-017,捷運,領航站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-018,捷運,高鐵桃園站,高鐵桃園駅,桃園機場捷運,高鉄桃園駅,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-019,捷運,桃園體育園區站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-020,捷運,興南站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-021,捷運,環北站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TYMC-022,捷運,老街溪站,,,,桃園市,,,,,,站名來源：桃園捷運車站資訊 https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1/A11；座標待核對。
-TMRT-001,捷運,北屯總站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-002,捷運,舊社站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-003,捷運,松竹站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-004,捷運,四維國小站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-005,捷運,文心崇德站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-006,捷運,文心中清站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-007,捷運,文華高中站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-008,捷運,文心櫻花站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-009,捷運,市政府站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-010,捷運,水安宮站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-011,捷運,文心森林公園站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-012,捷運,南屯站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-013,捷運,豐樂公園站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-014,捷運,大慶站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-015,捷運,九張犁站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-016,捷運,九德站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-017,捷運,烏日站,,,,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-TMRT-018,捷運,高鐵臺中站,高鐵台中駅,緑線,高鉄台中駅,台中市,,,,,,站名來源：台中捷運車站資訊 https://www.tmrt.com.tw/metro-life/station-information；座標待核對。
-KRTC-001,捷運,小港站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-002,捷運,高雄國際機場站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-003,捷運,草衙站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-004,捷運,前鎮高中站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-005,捷運,凱旋站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-006,捷運,獅甲站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-007,捷運,三多商圈站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-008,捷運,中央公園站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-009,捷運,高雄車站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-010,捷運,後驛站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-011,捷運,凹子底站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-012,捷運,巨蛋站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-013,捷運,生態園區站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-014,捷運,左營站,左營駅,紅線,左営駅,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-015,捷運,世運站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-016,捷運,油廠國小站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-017,捷運,楠梓科技園區站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-018,捷運,後勁站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-019,捷運,都會公園站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-020,捷運,青埔站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-021,捷運,橋頭糖廠站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-022,捷運,橋頭火車站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-023,捷運,岡山高醫站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-024,捷運,岡山車站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-025,捷運,哈瑪星站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-026,捷運,鹽埕埔站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-027,捷運,前金站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-028,捷運,美麗島站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-029,捷運,信義國小站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-030,捷運,文化中心站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-031,捷運,五塊厝站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-032,捷運,苓雅運動園區站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-033,捷運,衛武營站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-034,捷運,鳳山西站(高雄市議會)站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-035,捷運,鳳山站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-036,捷運,大東站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-037,捷運,鳳山國中站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KRTC-038,捷運,大寮站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-001,輕軌,籬仔內站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-002,輕軌,凱旋瑞田站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-003,輕軌,前鎮之星站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-004,輕軌,凱旋中華站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-005,輕軌,夢時代站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-006,輕軌,經貿園區站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-007,輕軌,軟體園區站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-008,輕軌,高雄展覽館站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-009,輕軌,旅運中心站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-010,輕軌,光榮碼頭站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-011,輕軌,真愛碼頭站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-012,輕軌,駁二大義站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-013,輕軌,駁二蓬萊站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-014,輕軌,哈瑪星站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-015,輕軌,壽山公園(金馬賓館當代美術館)站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-016,輕軌,文武聖殿站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-017,輕軌,鼓山區公所站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-018,輕軌,鼓山站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-019,輕軌,馬卡道站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-020,輕軌,臺鐵美術館站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-021,輕軌,內惟藝術中心站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-022,輕軌,美術館站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-023,輕軌,聯合醫院站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-024,輕軌,龍華國小站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-025,輕軌,愛河之心站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-026,輕軌,新上國小站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-027,輕軌,大順民族站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-028,輕軌,灣仔內(大順鼎山)站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-029,輕軌,高雄高工站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-030,輕軌,樹德家商站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-031,輕軌,科工館站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-032,輕軌,聖功醫院(道明中學)站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-033,輕軌,凱旋公園站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-034,輕軌,衛生局站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-035,輕軌,五權國小站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-036,輕軌,凱旋武昌站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-037,輕軌,凱旋二聖站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
-KLRT-038,輕軌,輕軌機廠站,,,,高雄市,,,,,,站名來源：高雄捷運營運路線圖 https://www.krtc.com.tw/KLRT/guide_map；座標待核對。
+HSR-01,高鐵,南港站,南港駅,台湾高速鉄道,南港駅,台北市,25.0534014,121.6071978,25530,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-02,高鐵,台北站,台北駅,台湾高速鉄道,台北駅,台北市,25.0473383,121.5171941,96589,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-03,高鐵,板橋站,板橋駅,台湾高速鉄道,板橋駅,新北市,25.0144987,121.4638419,34254,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-04,高鐵,桃園站,桃園駅,台湾高速鉄道,高鉄桃園駅,桃園市,25.0131149,121.2148635,56768,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-05,高鐵,新竹站,新竹駅,台湾高速鉄道,高鉄新竹駅,新竹縣,24.8081525,121.0401099,46994,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-06,高鐵,苗栗站,苗栗駅,台湾高速鉄道,高鉄苗栗駅,苗栗縣,24.6057102,120.8253718,8009,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-07,高鐵,台中站,台中駅,台湾高速鉄道,高鉄台中駅,台中市,24.1115367,120.6156077,79238,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-08,高鐵,彰化站,彰化駅,台湾高速鉄道,高鉄彰化駅,彰化縣,23.8741901,120.5746556,5709,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-09,高鐵,雲林站,雲林駅,台湾高速鉄道,高鉄雲林駅,雲林縣,23.7362864,120.4166507,10670,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-10,高鐵,嘉義站,嘉義駅,台湾高速鉄道,高鉄嘉義駅,嘉義縣,23.4592469,120.3230924,19422,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-11,高鐵,台南站,台南駅,台湾高速鉄道,高鉄台南駅,台南市,22.9246139,120.2855436,31125,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+HSR-12,高鐵,左營站,左營駅,台湾高速鉄道,左営駅,高雄市,22.6873374,120.3076003,60925,2026-09,https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/73225
+TRA-001,台鐵,基隆站,基隆駅,縦貫線北段,基隆駅,基隆市,25.13191,121.73837,19626,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-002,台鐵,三坑站,三坑駅,縦貫線北段,三坑駅,基隆市,25.12305,121.74202,3129,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-003,台鐵,七堵站,七堵駅,縦貫線北段,七堵駅,基隆市,25.09294,121.71415,13142,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-004,台鐵,百福站,百福駅,縦貫線北段,百福駅,基隆市,25.07795,121.69379,5392,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-005,台鐵,八堵站,八堵駅,縦貫線北段・宜蘭線,八堵駅,基隆市,25.10838,121.72904,4585,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-006,台鐵,暖暖站,暖暖駅,宜蘭線,暖暖駅,基隆市,25.10231,121.74031,1138,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-007,台鐵,五堵站,五堵駅,縦貫線北段,五堵駅,新北市,25.07799,121.66758,4645,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-008,台鐵,汐止站,汐止駅,縦貫線北段,汐止駅,新北市,25.0679,121.66113,22676,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-009,台鐵,汐科站,汐科駅,縦貫線北段,汐科駅,新北市,25.06406,121.65233,24442,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-010,台鐵,板橋站,板橋駅,縦貫線北段,板橋駅,新北市,25.01434,121.46377,50922,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-011,台鐵,浮洲站,浮洲駅,縦貫線北段,浮洲駅,新北市,25.00419,121.44477,7867,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-012,台鐵,樹林站,樹林駅,縦貫線北段,樹林駅,新北市,24.99123,121.42442,30384,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-013,台鐵,南樹林站,南樹林駅,縦貫線北段,南樹林駅,新北市,24.98044,121.40884,3095,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-014,台鐵,山佳站,山佳駅,縦貫線北段,山佳駅,新北市,24.97273,121.39254,3482,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-015,台鐵,鶯歌站,鶯歌駅,縦貫線北段,鶯歌駅,新北市,24.95455,121.35517,18563,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-016,台鐵,鳳鳴站,鳳鳴駅,縦貫線北段,鳳鳴駅,新北市,24.97268,121.33658,5044,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-017,台鐵,四腳亭站,四脚亭駅,宜蘭線,四脚亭駅,新北市,25.10281,121.76195,1570,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-018,台鐵,瑞芳站,瑞芳駅,宜蘭線・深澳線,瑞芳駅,新北市,25.10872,121.80599,10249,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-019,台鐵,猴硐站,猴硐駅,宜蘭線,猴硐駅,新北市,25.08702,121.82743,1212,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-020,台鐵,三貂嶺站,三貂嶺駅,宜蘭線・平渓線,三貂嶺駅,新北市,25.06555,121.82257,446,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-021,台鐵,牡丹站,牡丹駅,宜蘭線,牡丹駅,新北市,25.05871,121.85197,461,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-022,台鐵,雙溪站,双渓駅,宜蘭線,双渓駅,新北市,25.03851,121.86654,1648,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-023,台鐵,貢寮站,貢寮駅,宜蘭線,貢寮駅,新北市,25.02197,121.90879,368,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-024,台鐵,福隆站,福隆駅,宜蘭線,福隆駅,新北市,25.01595,121.94471,2677,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-025,台鐵,海科館站,海科館駅,深澳線,海科館駅,基隆市,25.13754,121.79997,118,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-026,台鐵,八斗子站,八斗子駅,深澳線,八斗子駅,新北市,25.13528,121.80286,329,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-027,台鐵,大華站,大華駅,平渓線,大華駅,新北市,25.04998,121.79732,34,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-028,台鐵,十分站,十分駅,平渓線,十分駅,新北市,25.04111,121.77514,2083,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-029,台鐵,望古站,望古駅,平渓線,望古駅,新北市,25.03445,121.76349,90,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-030,台鐵,嶺腳站,嶺脚駅,平渓線,嶺脚駅,新北市,25.03016,121.74795,106,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-031,台鐵,平溪站,平渓駅,平渓線,平渓駅,新北市,25.02571,121.74019,388,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-032,台鐵,菁桐站,菁桐駅,平渓線,菁桐駅,新北市,25.02391,121.72391,416,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-033,台鐵,南港站,南港駅,縦貫線北段,南港駅,台北市,25.05348,121.60706,34704,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-034,台鐵,松山站,松山駅,縦貫線北段,松山駅,台北市,25.04927,121.57906,36578,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-035,台鐵,臺北站,台北駅,縦貫線北段,台北駅,台北市,25.04775,121.51711,123417,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-036,台鐵,萬華站,万華駅,縦貫線北段,万華駅,台北市,25.03339,121.49996,10166,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-037,台鐵,桃園站,桃園駅,縦貫線北段,桃園駅,桃園市,24.98888,121.31449,55008,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-038,台鐵,內壢站,内壢駅,縦貫線北段,内壢駅,桃園市,24.97281,121.25826,20756,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-039,台鐵,中壢站,中壢駅,縦貫線北段,中壢駅,桃園市,24.95374,121.22589,48575,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-040,台鐵,平鎮站,平鎮駅,縦貫線北段,平鎮駅,桃園市,24.94301,121.21481,3502,2026-11,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 10月通車，採11月完整月份。 座標 https://data.gov.tw/dataset/33425
+TRA-041,台鐵,埔心站,埔心駅,縦貫線北段,埔心駅,桃園市,24.91939,121.18363,12444,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-042,台鐵,楊梅站,楊梅駅,縦貫線北段,楊梅駅,桃園市,24.91427,121.14637,10735,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-043,台鐵,富岡站,富岡駅,縦貫線北段,富岡駅,桃園市,24.93436,121.08309,4066,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-044,台鐵,新富站,新富駅,縦貫線北段,新富駅,桃園市,24.93109,121.06751,899,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-045,台鐵,北湖站,北湖駅,縦貫線北段,北湖駅,新竹縣,24.92218,121.05575,2191,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-046,台鐵,湖口站,湖口駅,縦貫線北段,湖口駅,新竹縣,24.90303,121.04412,8176,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-047,台鐵,新豐站,新豊駅,縦貫線北段,新豊駅,新竹縣,24.86939,120.99626,13195,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-048,台鐵,竹北站,竹北駅,縦貫線北段,竹北駅,新竹縣,24.83919,121.00946,13197,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-049,台鐵,北新竹站,北新竹駅,縦貫線北段・内湾線,北新竹駅,新竹市,24.80875,120.98381,6565,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-050,台鐵,新竹站,新竹駅,縦貫線北段,新竹駅,新竹市,24.80157,120.97157,42909,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-051,台鐵,三姓橋站,三姓橋駅,縦貫線北段,三姓橋駅,新竹市,24.78731,120.92844,3447,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-052,台鐵,香山站,香山駅,縦貫線北段,香山駅,新竹市,24.76311,120.91388,1399,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-053,台鐵,千甲站,千甲駅,内湾線,千甲駅,新竹市,24.80657,121.0034,838,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-054,台鐵,新莊站,新荘駅,内湾線,新荘駅（新竹市）,新竹市,24.78811,121.02196,4873,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-055,台鐵,上員站,上員駅,内湾線,上員駅,新竹縣,24.77776,121.05582,177,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-056,台鐵,榮華站,栄華駅,内湾線,栄華駅,新竹縣,24.74839,121.08319,462,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-057,台鐵,竹東站,竹東駅,内湾線,竹東駅,新竹縣,24.73823,121.09472,1425,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-058,台鐵,橫山站,横山駅,内湾線,横山駅（新竹県）,新竹縣,24.72041,121.11772,422,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-059,台鐵,九讚頭站,九賛頭駅,内湾線,九賛頭駅,新竹縣,24.72062,121.13622,108,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-060,台鐵,合興站,合興駅,内湾線,合興駅,新竹縣,24.71667,121.15437,66,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-061,台鐵,富貴站,富貴駅,内湾線,富貴駅,新竹縣,24.71551,121.16743,59,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-062,台鐵,內灣站,内湾駅,内湾線,内湾駅,新竹縣,24.70535,121.18255,831,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-063,台鐵,竹中站,竹中駅,内湾線・六家線,竹中駅,新竹縣,24.78145,121.03141,2112,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-064,台鐵,六家站,六家駅,六家線,高鉄新竹駅,新竹縣,24.80766,121.03941,9287,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-065,台鐵,談文站,談文駅,海岸線,談文駅,苗栗縣,24.65641,120.85825,121,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-066,台鐵,大山站,大山駅,海岸線,大山駅,苗栗縣,24.64565,120.80376,172,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-067,台鐵,後龍站,後竜駅,海岸線,後竜駅,苗栗縣,24.61621,120.78731,1855,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-068,台鐵,龍港站,竜港駅,海岸線,竜港駅,苗栗縣,24.61169,120.75812,66,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-069,台鐵,白沙屯站,白沙屯駅,海岸線,白沙屯駅,苗栗縣,24.56481,120.70824,1741,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-070,台鐵,新埔站,新埔駅,海岸線,新埔駅（苗栗県）,苗栗縣,24.54018,120.69518,140,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-071,台鐵,通霄站,通霄駅,海岸線,通霄駅,苗栗縣,24.49141,120.67843,1847,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-072,台鐵,苑裡站,苑裡駅,海岸線,苑裡駅,苗栗縣,24.44344,120.65146,3592,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-073,台鐵,崎頂站,崎頂駅,縦貫線北段,崎頂駅,苗栗縣,24.72291,120.87183,722,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-074,台鐵,竹南站,竹南駅,縦貫線北段・台中線・海岸線,竹南駅,苗栗縣,24.68654,120.88041,19795,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-075,台鐵,造橋站,造橋駅,台中線,造橋駅,苗栗縣,24.64186,120.86721,864,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-076,台鐵,豐富站,豊富駅,台中線,高鉄苗栗駅,苗栗縣,24.60429,120.82637,2457,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-077,台鐵,苗栗站,苗栗駅,台中線,苗栗駅,苗栗縣,24.57001,120.82233,11721,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-078,台鐵,南勢站,南勢駅,台中線,南勢駅,苗栗縣,24.52246,120.79154,337,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-079,台鐵,銅鑼站,銅鑼駅,台中線,銅鑼駅,苗栗縣,24.48634,120.78617,1927,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-080,台鐵,三義站,三義駅,台中線,三義駅,苗栗縣,24.42066,120.77393,1580,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-081,台鐵,日南站,日南駅,海岸線,日南駅,台中市,24.37815,120.65412,716,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-082,台鐵,大甲站,大甲駅,海岸線,大甲駅,台中市,24.34448,120.62702,5804,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-083,台鐵,臺中港站,台中港駅,海岸線,台中港駅,台中市,24.30441,120.60231,196,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-084,台鐵,清水站,清水駅,海岸線,清水駅,台中市,24.26364,120.56918,3054,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-085,台鐵,沙鹿站,沙鹿駅,海岸線,沙鹿駅,台中市,24.23702,120.55752,6172,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-086,台鐵,龍井站,竜井駅,海岸線,竜井駅,台中市,24.19748,120.54335,1235,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-087,台鐵,大肚站,大肚駅,海岸線,大肚駅,台中市,24.15417,120.54249,1627,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-088,台鐵,泰安站,泰安駅,台中線,泰安駅,台中市,24.33146,120.74181,912,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-089,台鐵,后里站,后里駅,台中線,后里駅,台中市,24.30933,120.73288,5165,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-090,台鐵,豐原站,豊原駅,台中線,豊原駅,台中市,24.25438,120.72374,16858,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-091,台鐵,栗林站,栗林駅,台中線,栗林駅,台中市,24.23461,120.7106,2218,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-092,台鐵,潭子站,潭子駅,台中線,潭子駅,台中市,24.21214,120.70564,5381,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-093,台鐵,頭家厝站,頭家厝駅,台中線,頭家厝駅,台中市,24.19572,120.70398,1681,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-094,台鐵,松竹站,松竹駅,台中線,松竹駅,台中市,24.18035,120.70193,6541,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-095,台鐵,太原站,太原駅,台中線,太原駅,台中市,24.16449,120.69988,4674,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-096,台鐵,精武站,精武駅,台中線,精武駅,台中市,24.14887,120.69784,3289,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-097,台鐵,臺中站,台中駅,台中線,台中駅,台中市,24.13728,120.68691,49894,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-098,台鐵,五權站,五権駅,台中線,五権駅,台中市,24.12877,120.66654,4240,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-099,台鐵,大慶站,大慶駅,台中線,大慶駅,台中市,24.11911,120.64795,6834,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-100,台鐵,烏日站,烏日駅,台中線,烏日駅,台中市,24.10867,120.62244,1322,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-101,台鐵,新烏日站,新烏日駅,台中線,高鉄台中駅,台中市,24.10937,120.61421,18438,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-102,台鐵,成功站,成功駅,台中線・成追線,成功駅,台中市,24.11424,120.59021,1665,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-103,台鐵,追分站,追分駅,海岸線・成追線,追分駅,台中市,24.12051,120.57018,759,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-104,台鐵,彰化站,彰化駅,台中線・海岸線・縦貫線南段,彰化駅,彰化縣,24.08177,120.53854,26996,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-105,台鐵,花壇站,花壇駅,縦貫線南段,花壇駅,彰化縣,24.02502,120.53742,2582,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-106,台鐵,大村站,大村駅,縦貫線南段,大村駅,彰化縣,23.99002,120.56062,1806,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-107,台鐵,員林站,員林駅,縦貫線南段,員林駅,彰化縣,23.95947,120.56977,15455,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-108,台鐵,永靖站,永靖駅,縦貫線南段,永靖駅,彰化縣,23.92808,120.57173,1247,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-109,台鐵,社頭站,社頭駅,縦貫線南段,社頭駅,彰化縣,23.89573,120.58077,2260,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-110,台鐵,田中站,田中駅,縦貫線南段,田中駅,彰化縣,23.85843,120.59146,4718,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-111,台鐵,二水站,二水駅,縦貫線南段・集集線,二水駅,彰化縣,23.81321,120.61805,2580,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-112,台鐵,源泉站,源泉駅,集集線,源泉駅,彰化縣,23.79845,120.64211,38,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-113,台鐵,濁水站,濁水駅,集集線,濁水駅,南投縣,23.83467,120.70467,261,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-114,台鐵,龍泉站,竜泉駅,集集線,竜泉駅,南投縣,23.83521,120.75014,40,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-115,台鐵,集集站,集集駅,集集線,集集駅,南投縣,23.82647,120.78495,576,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-116,台鐵,水里站,水里駅,集集線,水里駅,南投縣,23.81845,120.85332,371,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-117,台鐵,車埕站,車埕駅,集集線,車埕駅,南投縣,23.83263,120.86572,1030,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-118,台鐵,林內站,林内駅,縦貫線南段,林内駅,雲林縣,23.75967,120.61499,1602,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-119,台鐵,石榴站,石榴駅,縦貫線南段,石榴駅,雲林縣,23.73167,120.57998,483,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-120,台鐵,斗六站,斗六駅,縦貫線南段,斗六駅,雲林縣,23.71184,120.54099,11133,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-121,台鐵,斗南站,斗南駅,縦貫線南段,斗南駅,雲林縣,23.67257,120.48089,4077,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-122,台鐵,石龜站,石亀駅,縦貫線南段,石亀駅,雲林縣,23.63951,120.47106,243,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-123,台鐵,大林站,大林駅,縦貫線南段,大林駅,嘉義縣,23.60089,120.45597,3804,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-124,台鐵,民雄站,民雄駅,縦貫線南段,民雄駅,嘉義縣,23.55522,120.43165,4905,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-125,台鐵,嘉北站,嘉北駅,縦貫線南段,嘉北駅,嘉義市,23.49981,120.44851,1613,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-126,台鐵,嘉義站,嘉義駅,縦貫線南段,嘉義駅,嘉義市,23.47915,120.44114,20986,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-127,台鐵,水上站,水上駅,縦貫線南段,水上駅,嘉義縣,23.43398,120.39971,1306,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-128,台鐵,南靖站,南靖駅,縦貫線南段,南靖駅,嘉義縣,23.41344,120.38654,404,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-129,台鐵,後壁站,後壁駅,縦貫線南段,後壁駅,台南市,23.36626,120.36058,1079,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-130,台鐵,新營站,新営駅,縦貫線南段,新営駅,台南市,23.30673,120.32307,10371,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-131,台鐵,柳營站,柳営駅,縦貫線南段,柳営駅,台南市,23.27762,120.32252,1162,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-132,台鐵,林鳳營站,林鳳営駅,縦貫線南段,林鳳営駅,台南市,23.24259,120.32107,1116,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-133,台鐵,隆田站,隆田駅,縦貫線南段,隆田駅,台南市,23.19271,120.31917,2543,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-134,台鐵,拔林站,抜林駅,縦貫線南段,抜林駅,台南市,23.17284,120.32125,369,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-135,台鐵,善化站,善化駅,縦貫線南段,善化駅,台南市,23.13333,120.30653,7127,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-136,台鐵,南科站,南科駅,縦貫線南段,南科駅,台南市,23.10726,120.30202,2961,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-137,台鐵,新市站,新市駅,縦貫線南段,新市駅,台南市,23.06823,120.29004,4474,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-138,台鐵,永康站,永康駅,縦貫線南段,永康駅,台南市,23.03825,120.25347,6613,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-139,台鐵,大橋站,大橋駅,縦貫線南段,大橋駅,台南市,23.01923,120.22429,8092,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-140,台鐵,臺南站,台南駅,縦貫線南段,台南駅,台南市,22.99681,120.21295,52284,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-141,台鐵,保安站,保安駅,縦貫線南段,保安駅,台南市,22.93296,120.23158,3148,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-142,台鐵,仁德站,仁徳駅,縦貫線南段,仁徳駅,台南市,22.92354,120.24054,1612,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-143,台鐵,中洲站,中洲駅,縦貫線南段・沙崙線,中洲駅,台南市,22.90446,120.25284,786,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-144,台鐵,長榮大學站,長栄大学駅,沙崙線,長栄大学駅,台南市,22.90729,120.27263,949,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-145,台鐵,沙崙站,沙崙駅,沙崙線,高鉄台南駅,台南市,22.92407,120.28622,7319,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-146,台鐵,大湖站,大湖駅,縦貫線南段,大湖駅,高雄市,22.87821,120.25384,3591,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-147,台鐵,路竹站,路竹駅,縦貫線南段,路竹駅,高雄市,22.85404,120.26619,3813,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-148,台鐵,岡山站,岡山駅,縦貫線南段,岡山駅,高雄市,22.79223,120.30004,6759,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-149,台鐵,橋頭站,橋頭駅,縦貫線南段,橋頭駅,高雄市,22.76098,120.31011,2844,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-150,台鐵,楠梓站,楠梓駅,縦貫線南段,楠梓駅,高雄市,22.72696,120.32425,5132,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-151,台鐵,新左營站,新左營駅,縦貫線南段,左営駅,高雄市,22.68754,120.30678,26574,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-152,台鐵,左營站,左営駅,縦貫線南段,左営駅（旧城）,高雄市,22.67445,120.29401,1635,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-153,台鐵,內惟站,内惟駅,縦貫線南段,内惟駅,高雄市,22.66589,120.28701,2239,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-154,台鐵,美術館站,美術館駅,縦貫線南段,台鉄美術館駅,高雄市,22.65185,120.28148,3239,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-155,台鐵,鼓山站,鼓山駅,縦貫線南段,鼓山駅,高雄市,22.64181,120.28071,1196,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-156,台鐵,三塊厝站,三塊厝駅,縦貫線南段,三塊厝駅,高雄市,22.63931,120.29414,1389,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-157,台鐵,高雄站,高雄駅,縦貫線南段・屏東線,高雄駅,高雄市,22.63946,120.30292,32585,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-158,台鐵,民族站,民族駅,屏東線,民族駅,高雄市,22.63879,120.31494,1912,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-159,台鐵,科工館站,科工館駅,屏東線,科工館駅,高雄市,22.63709,120.32603,4237,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-160,台鐵,正義站,正義駅,屏東線,正義駅,高雄市,22.63425,120.34245,3162,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-161,台鐵,鳳山站,鳳山駅,屏東線,鳳山駅（台鉄）,高雄市,22.63145,120.35745,11927,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-162,台鐵,後庄站,後庄駅,屏東線,後庄駅,高雄市,22.64016,120.39131,1523,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-163,台鐵,九曲堂站,九曲堂駅,屏東線,九曲堂駅,高雄市,22.65641,120.42089,2970,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-164,台鐵,六塊厝站,六塊厝駅,屏東線,六塊厝駅,屏東縣,22.66597,120.46497,324,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-165,台鐵,屏東站,屏東駅,屏東線,屏東駅,屏東縣,22.66905,120.48617,23072,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-166,台鐵,歸來站,帰来駅,屏東線,帰来駅,屏東縣,22.65246,120.50263,710,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-167,台鐵,麟洛站,麟洛駅,屏東線,麟洛駅,屏東縣,22.63481,120.51432,477,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-168,台鐵,西勢站,西勢駅,屏東線,西勢駅,屏東縣,22.61637,120.52649,2151,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-169,台鐵,竹田站,竹田駅,屏東線,竹田駅,屏東縣,22.58658,120.53978,741,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-170,台鐵,潮州站,潮州駅,屏東線,潮州駅,屏東縣,22.55008,120.53604,8805,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-171,台鐵,崁頂站,崁頂駅,屏東線,崁頂駅（屏東県）,屏東縣,22.51311,120.51481,310,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-172,台鐵,南州站,南州駅,屏東線,南州駅,屏東縣,22.49207,120.51174,1126,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-173,台鐵,鎮安站,鎮安駅,屏東線,鎮安駅,屏東縣,22.45794,120.51129,85,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-174,台鐵,林邊站,林辺駅,屏東線,林辺駅,屏東縣,22.43135,120.51529,1151,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-175,台鐵,佳冬站,佳冬駅,屏東線,佳冬駅,屏東縣,22.41409,120.54774,455,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-176,台鐵,東海站,東海駅,屏東線,東海駅,屏東縣,22.39897,120.57236,243,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-177,台鐵,枋寮站,枋寮駅,屏東線・南廻線,枋寮駅,屏東縣,22.36802,120.59511,2318,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-178,台鐵,加祿站,加禄駅,南廻線,加禄駅,屏東縣,22.33085,120.62445,75,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-179,台鐵,內獅站,内獅駅,南廻線,内獅駅,屏東縣,22.30617,120.64331,2,2026-09,https://data.gov.tw/dataset/8792,9月僅17日有紀錄，合計47人次，按30個日曆日計算。 座標 https://data.gov.tw/dataset/33425
+TRA-180,台鐵,枋山站,枋山駅,南廻線,枋山駅,屏東縣,22.26704,120.65947,12,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-181,台鐵,池上站,池上駅,台東線,池上駅,台東縣,23.12613,121.21949,1613,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-182,台鐵,海端站,海端駅,台東線,海端駅,台東縣,23.10292,121.17676,18,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-183,台鐵,關山站,関山駅,台東線,関山駅,台東縣,23.04566,121.16431,1281,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-184,台鐵,瑞和站,瑞和駅,台東線,瑞和駅,台東縣,22.97997,121.15595,23,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-185,台鐵,瑞源站,瑞源駅,台東線,瑞源駅,台東縣,22.95604,121.15901,80,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-186,台鐵,鹿野站,鹿野駅,台東線,鹿野駅,台東縣,22.91249,121.13701,469,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-187,台鐵,山里站,山里駅,台東線,山里駅,台東縣,22.86194,121.13778,26,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-188,台鐵,臺東站,台東駅,台東線・南廻線,台東駅,台東縣,22.79372,121.1231,12014,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-189,台鐵,康樂站,康楽駅,南廻線,康楽駅,台東縣,22.76426,121.09356,43,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-190,台鐵,知本站,知本駅,南廻線,知本駅,台東縣,22.71022,121.06068,1469,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-191,台鐵,太麻里站,太麻里駅,南廻線,太麻里駅,台東縣,22.61883,121.00492,513,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-192,台鐵,金崙站,金崙駅,南廻線,金崙駅,台東縣,22.53161,120.96721,1228,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-193,台鐵,瀧溪站,瀧渓駅,南廻線,瀧渓駅,台東縣,22.46102,120.94176,46,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-194,台鐵,大武站,大武駅,南廻線,大武駅,台東縣,22.36526,120.90094,418,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-195,台鐵,和平站,和平駅,北廻線,和平駅,花蓮縣,24.29839,121.75344,1301,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-196,台鐵,和仁站,和仁駅,北廻線,和仁駅,花蓮縣,24.24225,121.71182,85,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-197,台鐵,崇德站,崇徳駅,北廻線,崇徳駅,花蓮縣,24.17199,121.65536,46,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-198,台鐵,新城站,新城駅,北廻線,新城駅,花蓮縣,24.12756,121.64086,816,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-199,台鐵,景美站,景美駅,北廻線,景美駅（花蓮県）,花蓮縣,24.09041,121.61095,26,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-200,台鐵,北埔站,北埔駅,北廻線,北埔駅,花蓮縣,24.03253,121.60166,359,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-201,台鐵,花蓮站,花蓮駅,北廻線・台東線,花蓮駅,花蓮縣,23.99265,121.60131,22261,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-202,台鐵,吉安站,吉安駅,台東線,吉安駅,花蓮縣,23.96823,121.58266,1381,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-203,台鐵,志學站,志学駅,台東線,志学駅,花蓮縣,23.90769,121.5295,1050,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-204,台鐵,平和站,平和駅,台東線,平和駅,花蓮縣,23.88279,121.52045,29,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-205,台鐵,壽豐站,寿豊駅,台東線,寿豊駅,花蓮縣,23.86901,121.51064,794,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-206,台鐵,豐田站,豊田駅,台東線,豊田駅,花蓮縣,23.84842,121.49618,105,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-207,台鐵,林榮新光站,林栄新光駅,台東線,林栄新光駅,花蓮縣,23.80176,121.46169,49,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-208,台鐵,南平站,南平駅,台東線,南平駅,花蓮縣,23.78231,121.45824,44,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-209,台鐵,鳳林站,鳳林駅,台東線,鳳林駅,花蓮縣,23.74634,121.44701,862,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-210,台鐵,萬榮站,万栄駅,台東線,万栄駅,花蓮縣,23.71199,121.41907,107,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-211,台鐵,光復站,光復駅,台東線,光復駅,花蓮縣,23.66631,121.42117,1151,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-212,台鐵,大富站,大富駅,台東線,大富駅,花蓮縣,23.60571,121.38963,23,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-213,台鐵,富源站,富源駅,台東線,富源駅,花蓮縣,23.58031,121.38008,84,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-214,台鐵,瑞穗站,瑞穂駅,台東線,瑞穂駅,花蓮縣,23.49738,121.37684,1514,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-215,台鐵,三民站,三民駅,台東線,三民駅,花蓮縣,23.42458,121.34539,29,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-216,台鐵,玉里站,玉里駅,台東線,玉里駅,花蓮縣,23.33155,121.31172,3233,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-217,台鐵,東里站,東里駅,台東線,東里駅,花蓮縣,23.27234,121.30418,21,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-218,台鐵,東竹站,東竹駅,台東線,東竹駅,花蓮縣,23.22605,121.27842,16,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-219,台鐵,富里站,富里駅,台東線,富里駅,花蓮縣,23.17924,121.24864,467,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-220,台鐵,石城站,石城駅,宜蘭線,石城駅,宜蘭縣,24.97832,121.94507,49,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-221,台鐵,大里站,大里駅,宜蘭線,大里駅,宜蘭縣,24.96677,121.92253,375,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-222,台鐵,大溪站,大渓駅,宜蘭線,大渓駅,宜蘭縣,24.93836,121.88983,438,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-223,台鐵,龜山站,亀山駅,宜蘭線,亀山駅,宜蘭縣,24.90484,121.8689,177,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-224,台鐵,外澳站,外澳駅,宜蘭線,外澳駅,宜蘭縣,24.88375,121.84572,314,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-225,台鐵,頭城站,頭城駅,宜蘭線,頭城駅,宜蘭縣,24.85898,121.82258,2734,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-226,台鐵,頂埔站,頂埔駅,宜蘭線,頂埔駅（宜蘭県）,宜蘭縣,24.84391,121.80913,199,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-227,台鐵,礁溪站,礁渓駅,宜蘭線,礁渓駅,宜蘭縣,24.82703,121.77535,4026,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-228,台鐵,四城站,四城駅,宜蘭線,四城駅,宜蘭縣,24.78681,121.76271,245,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-229,台鐵,宜蘭站,宜蘭駅,宜蘭線,宜蘭駅,宜蘭縣,24.75457,121.75803,8297,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-230,台鐵,二結站,二結駅,宜蘭線,二結駅,宜蘭縣,24.70528,121.77409,281,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-231,台鐵,中里站,中里駅,宜蘭線,中里駅,宜蘭縣,24.69415,121.77526,90,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-232,台鐵,羅東站,羅東駅,宜蘭線,羅東駅,宜蘭縣,24.67791,121.77464,9578,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-233,台鐵,冬山站,冬山駅,宜蘭線,冬山駅,宜蘭縣,24.63633,121.79211,1089,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-234,台鐵,永樂站,永楽駅,北廻線,永楽駅,宜蘭縣,24.56843,121.84458,23,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-235,台鐵,東澳站,東澳駅,北廻線,東澳駅,宜蘭縣,24.51827,121.83072,340,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-236,台鐵,南澳站,南澳駅,北廻線,南澳駅,宜蘭縣,24.46342,121.80103,1440,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-237,台鐵,武塔站,武塔駅,北廻線,武塔駅,宜蘭縣,24.44879,121.77601,23,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-238,台鐵,漢本站,漢本駅,北廻線,漢本駅,宜蘭縣,24.33543,121.76838,15,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-239,台鐵,蘇澳新站,蘇澳新駅,宜蘭線・北廻線,蘇澳新駅,宜蘭縣,24.60852,121.82735,1444,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRA-240,台鐵,蘇澳站,蘇澳駅,宜蘭線,蘇澳駅,宜蘭縣,24.59516,121.85143,1058,2026-09,https://data.gov.tw/dataset/8792,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/33425
+TRTC-001,捷運,動物園站,動物園駅,文湖線,動物園駅,台北市,24.998205,121.579501,11920,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-002,捷運,木柵站,木柵駅,文湖線,木柵駅,台北市,24.99824,121.573127,8941,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-003,捷運,萬芳社區站,万芳社区駅,文湖線,万芳社区駅,台北市,24.99857,121.568088,4582,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-004,捷運,萬芳醫院站,万芳医院駅,文湖線,万芳医院駅,台北市,24.99932,121.558092,22786,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-005,捷運,辛亥站,辛亥駅,文湖線,辛亥駅,台北市,25.005455,121.5570455,6597,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-006,捷運,麟光站,麟光駅,文湖線,麟光駅,台北市,25.018495,121.5588335,8603,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-007,捷運,六張犁站,六張犁駅,文湖線,六張犁駅,台北市,25.02381,121.55302,20378,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-008,捷運,科技大樓站,科技大楼駅,文湖線,科技大楼駅,台北市,25.02612,121.5434615,28631,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-009,捷運,大安站,大安駅,文湖線・淡水信義線,大安駅,台北市,25.033311,121.54237,47252,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-010,捷運,忠孝復興站,忠孝復興駅,文湖線・板南線,忠孝復興駅,台北市,25.041749,121.545026,86545,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-011,捷運,南京復興站,南京復興駅,松山新店線・文湖線,南京復興駅,台北市,25.052044,121.544303,79900,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-012,捷運,中山國中站,中山国中駅,文湖線,中山国中駅,台北市,25.06085,121.544215,24983,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-013,捷運,松山機場站,松山機場駅,文湖線,松山機場駅,台北市,25.0629075,121.55201,11108,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-014,捷運,大直站,大直駅,文湖線,大直駅,台北市,25.07943,121.54679,17807,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-015,捷運,劍南路站,剣南路駅,文湖線,剣南路駅,台北市,25.08483,121.5555825,21767,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-016,捷運,西湖站,西湖駅,文湖線,西湖駅,台北市,25.08216,121.567227,24670,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-017,捷運,港墘站,港墘駅,文湖線,港墘駅,台北市,25.08007,121.57516,31267,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-018,捷運,文德站,文徳駅,文湖線,文徳駅,台北市,25.078455,121.5849995,11147,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-019,捷運,內湖站,内湖駅,文湖線,内湖駅,台北市,25.083675,121.594363,20039,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-020,捷運,大湖公園站,大湖公園駅,文湖線,大湖公園駅,台北市,25.083805,121.602214,6908,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-021,捷運,葫洲站,葫洲駅,文湖線,葫洲駅,台北市,25.07271,121.6071455,16401,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-022,捷運,東湖站,東湖駅,文湖線,東湖駅,台北市,25.067455,121.611535,17282,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-023,捷運,南港軟體園區站,南港軟体園区駅,文湖線,南港軟体園区駅,台北市,25.05992,121.615,14070,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-024,捷運,南港展覽館站,南港展覧館駅,板南線・文湖線,南港展覧館駅,台北市,25.054919,121.616861,64744,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-025,捷運,廣慈/奉天宮站,広慈／奉天宮駅,淡水信義線,広慈／奉天宮駅,台北市,25.0375827,121.581789,18296,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-026,捷運,象山站,象山駅,淡水信義線,象山駅,台北市,25.032395,121.570116,25773,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-027,捷運,台北101/世貿站,台北101／世貿駅,淡水信義線,台北101／世貿駅,台北市,25.032865,121.563667,65841,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-028,捷運,信義安和站,信義安和駅,淡水信義線,信義安和駅,台北市,25.033015,121.552326,37868,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-029,捷運,大安森林公園站,大安森林公園駅,淡水信義線,大安森林公園駅,台北市,25.033225,121.536151,19118,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-030,捷運,東門站,東門駅,淡水信義線・中和新蘆線,東門駅,台北市,25.033894,121.528766,53888,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-031,捷運,中正紀念堂站,中正紀念堂駅,淡水信義線・松山新店線,中正紀念堂駅,台北市,25.032767,121.518273,52830,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-032,捷運,台大醫院站,台大医院駅,淡水信義線,台大医院駅,台北市,25.041399,121.51602,42244,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-033,捷運,台北車站,台北駅,淡水信義線・板南線,台北駅,台北市,25.04631,121.517415,302838,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-034,捷運,中山站,中山駅,淡水信義線・松山新店線,中山駅,台北市,25.052621,121.520364,105035,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-035,捷運,雙連站,双連駅,淡水信義線,双連駅,台北市,25.057575,121.520685,43185,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-036,捷運,民權西路站,民権西路駅,淡水信義線・中和新蘆線,民権西路駅,台北市,25.06235,121.519585,46729,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-037,捷運,圓山站,円山駅,淡水信義線,円山駅,台北市,25.0714085,121.520074,54152,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-038,捷運,劍潭站,剣潭駅,淡水信義線,剣潭駅,台北市,25.0842015,121.5249545,54303,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-039,捷運,士林站,士林駅,淡水信義線,士林駅,台北市,25.0934925,121.52623,53514,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-040,捷運,芝山站,芝山駅,淡水信義線,芝山駅,台北市,25.102718,121.522546,45295,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-041,捷運,明德站,明徳駅,淡水信義線,明徳駅,台北市,25.109815,121.518785,25066,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-042,捷運,石牌站,石牌駅,淡水信義線,石牌駅,台北市,25.114455,121.515572,56262,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-043,捷運,唭哩岸站,唭哩岸駅,淡水信義線,唭哩岸駅,台北市,25.1208515,121.506234,14031,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-044,捷運,奇岩站,奇岩駅,淡水信義線,奇岩駅,台北市,25.1254705,121.50114,16450,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-045,捷運,北投站,北投駅,淡水信義線・新北投支線,北投駅,台北市,25.1318185,121.4986475,35520,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-046,捷運,新北投站,新北投駅,新北投支線,新北投駅,台北市,25.1369315,121.5025955,10628,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-047,捷運,復興崗站,復興崗駅,淡水信義線,復興崗駅,台北市,25.137497,121.485456,7825,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-048,捷運,忠義站,忠義駅,淡水信義線,忠義駅,台北市,25.1309225,121.4732975,5944,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-049,捷運,關渡站,関渡駅,淡水信義線,関渡駅,台北市,25.12551,121.467,24482,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-050,捷運,景美站,景美駅,松山新店線,景美駅,台北市,24.992824,121.5406975,31384,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-051,捷運,萬隆站,万隆駅,松山新店線,万隆駅,台北市,25.001978,121.539008,20450,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-052,捷運,公館站,公館駅,松山新店線,公館駅,台北市,25.014781,121.534358,56678,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-053,捷運,台電大樓站,台電大楼駅,松山新店線,台電大楼駅,台北市,25.020733,121.5281435,30383,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-054,捷運,古亭站,古亭駅,松山新店線・中和新蘆線,古亭駅,台北市,25.026373,121.522868,60736,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-055,捷運,小南門站,小南門駅,松山新店線,小南門駅,台北市,25.035585,121.51088,19986,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-056,捷運,西門站,西門駅,板南線・松山新店線,西門駅,台北市,25.042025,121.508175,133213,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-057,捷運,北門站,北門駅,松山新店線,北門駅,台北市,25.049554,121.510184,33955,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-058,捷運,松江南京站,松江南京駅,松山新店線・中和新蘆線,松江南京駅,台北市,25.052693,121.53285,71526,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-059,捷運,台北小巨蛋站,台北小巨蛋駅,松山新店線,台北小巨蛋駅,台北市,25.05152,121.552549,43174,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-060,捷運,南京三民站,南京三民駅,松山新店線,南京三民駅,台北市,25.051588,121.56471,44446,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-061,捷運,松山站,松山駅,松山新店線,松山駅,台北市,25.050118,121.577706,48922,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-062,捷運,忠孝新生站,忠孝新生駅,板南線・中和新蘆線,忠孝新生駅,台北市,25.042498,121.53321,72548,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-063,捷運,行天宮站,行天宮駅,中和新蘆線,行天宮駅,台北市,25.05924,121.53315,51720,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-064,捷運,中山國小站,中山国小駅,中和新蘆線,中山国小駅,台北市,25.062665,121.526609,33901,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-065,捷運,大橋頭站,大橋頭駅,中和新蘆線,大橋頭駅,台北市,25.06322,121.5130035,26531,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-066,捷運,龍山寺站,竜山寺駅,板南線,竜山寺駅,台北市,25.03528,121.500325,55719,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-067,捷運,善導寺站,善導寺駅,板南線,善導寺駅,台北市,25.04468,121.523885,44141,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-068,捷運,忠孝敦化站,忠孝敦化駅,板南線,忠孝敦化駅,台北市,25.041505,121.55045,60356,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-069,捷運,國父紀念館站,国父紀念館駅,板南線,国父紀念館駅,台北市,25.04137,121.557815,73956,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-070,捷運,市政府站,市政府駅,板南線,市政府駅,台北市,25.041135,121.565685,122822,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-071,捷運,永春站,永春駅,板南線,永春駅,台北市,25.040855,121.5762,38128,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-072,捷運,後山埤站,後山埤駅,板南線,後山埤駅,台北市,25.044715,121.58227,30736,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-073,捷運,昆陽站,昆陽駅,板南線,昆陽駅,台北市,25.0504585,121.5932285,31013,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-074,捷運,南港站,南港駅,板南線,南港駅,台北市,25.052035,121.60697,52277,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-075,捷運,竹圍站,竹囲駅,淡水信義線,竹囲駅,新北市,25.1369,121.45955,18314,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-076,捷運,紅樹林站,紅樹林駅,淡水信義線,紅樹林駅,新北市,25.15399,121.4588,29071,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-077,捷運,淡水站,淡水駅,淡水信義線,淡水駅,新北市,25.167745,121.445805,62859,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-078,捷運,新店站,新店駅,松山新店線,新店駅,新北市,24.95761,121.53746,23135,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-079,捷運,新店區公所站,新店区公所駅,松山新店線,新店区公所駅,新北市,24.96744,121.5413,24003,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-080,捷運,七張站,七張駅,松山新店線・小碧潭支線,七張駅,新北市,24.97545,121.542985,29410,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-081,捷運,小碧潭站,小碧潭駅,小碧潭支線,小碧潭駅,新北市,24.97188,121.53058,7035,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-082,捷運,大坪林站,大坪林駅,松山新店線,大坪林駅,新北市,24.9827205,121.54134,38599,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://data.gov.tw/dataset/131734
+TRTC-083,捷運,南勢角站,南勢角駅,中和新蘆線,南勢角駅,新北市,24.990065,121.509237,38975,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-084,捷運,景安站,景安駅,中和新蘆線,景安駅,新北市,24.99392,121.505114,41423,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://data.gov.tw/dataset/131734
+TRTC-085,捷運,永安市場站,永安市場駅,中和新蘆線,永安市場駅,新北市,25.002895,121.511225,47584,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-086,捷運,頂溪站,頂渓駅,中和新蘆線,頂渓駅,新北市,25.013858,121.515462,64802,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-087,捷運,台北橋站,台北橋駅,中和新蘆線,台北橋駅,新北市,25.063075,121.500575,21131,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-088,捷運,菜寮站,菜寮駅,中和新蘆線,菜寮駅,新北市,25.059451,121.491421,20727,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-089,捷運,三重站,三重駅,中和新蘆線,三重駅,新北市,25.05571,121.48422,19709,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-090,捷運,先嗇宮站,先嗇宮駅,中和新蘆線,先嗇宮駅,新北市,25.04632,121.47165,10086,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-091,捷運,頭前庄站,頭前庄駅,中和新蘆線,頭前庄駅,新北市,25.039735,121.461655,10074,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://data.gov.tw/dataset/131734
+TRTC-092,捷運,新莊站,新荘駅,中和新蘆線,新荘駅,新北市,25.03608,121.45218,22287,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-093,捷運,輔大站,輔大駅,中和新蘆線,輔大駅,新北市,25.03279,121.435735,20553,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-094,捷運,丹鳳站,丹鳳駅,中和新蘆線,丹鳳駅,新北市,25.029073,121.422422,18218,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-095,捷運,迴龍站,迴竜駅,中和新蘆線,迴竜駅,新北市,25.022107,121.411757,21880,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-096,捷運,三重國小站,三重国小駅,中和新蘆線,三重国小駅,新北市,25.070275,121.49701,24238,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-097,捷運,三和國中站,三和国中駅,中和新蘆線,三和国中駅,新北市,25.07646,121.486795,25668,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-098,捷運,徐匯中學站,徐匯中学駅,中和新蘆線,徐匯中学駅,新北市,25.080485,121.479945,24123,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-099,捷運,三民高中站,三民高中駅,中和新蘆線,三民高中駅,新北市,25.085425,121.473365,23663,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-100,捷運,蘆洲站,蘆洲駅,中和新蘆線,蘆洲駅,新北市,25.09152,121.46471,28626,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-101,捷運,頂埔站,頂埔駅,板南線,頂埔駅,新北市,24.96012,121.4205,31003,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-102,捷運,永寧站,永寧駅,板南線,永寧駅,新北市,24.96682,121.43613,25933,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-103,捷運,土城站,土城駅,板南線,土城駅,新北市,24.97313,121.44432,17377,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-104,捷運,海山站,海山駅,板南線,海山駅,新北市,24.985305,121.44873,46620,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-105,捷運,亞東醫院站,亜東医院駅,板南線,亜東医院駅,新北市,24.99828,121.452465,47406,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-106,捷運,府中站,府中駅,板南線,府中駅,新北市,25.008465,121.459276,56316,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-107,捷運,板橋站,板橋駅,板南線,板橋駅,新北市,25.013825,121.462305,81155,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-108,捷運,新埔站,新埔駅,板南線,新埔駅,新北市,25.02327,121.468055,73113,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+TRTC-109,捷運,江子翠站,江子翠駅,板南線,江子翠駅,新北市,25.030265,121.47257,55594,2026-09,https://web.metro.taipei/RidershipPerStation/202609_cht.ods,全月進出人次合計除以30，四捨五入。 座標 https://data.gov.tw/dataset/131734
+NTMC-Y-001,捷運,大坪林站,大坪林駅,環状線,大坪林駅,新北市,24.98272,121.54134,14357,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-002,捷運,十四張站,十四張駅,環状線,十四張駅,新北市,24.984333,121.527698,7231,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-003,捷運,秀朗橋站,秀朗橋駅,環状線,秀朗橋駅,新北市,24.990549,121.525051,4864,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-004,捷運,景平站,景平駅,環状線,景平駅,新北市,24.992143,121.516386,6948,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-005,捷運,景安站,景安駅,環状線,景安駅,新北市,24.99392,121.505114,14989,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-006,捷運,中和站,中和駅,環状線,中和駅,新北市,25.002382,121.495978,9752,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-007,捷運,橋和站,橋和駅,環状線,橋和駅,新北市,25.004413,121.490461,4550,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-008,捷運,中原站,中原駅,環状線,中原駅,新北市,25.00841,121.484159,5815,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-009,捷運,板新站,板新駅,環状線,板新駅,新北市,25.014436,121.472269,5960,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-010,捷運,板橋站,板橋駅,環状線,板橋駅,新北市,25.015156,121.464825,24227,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-011,捷運,新埔民生站,新埔民生駅,環状線,新埔駅,新北市,25.026282,121.466831,9210,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 與新埔駅為站外轉乘。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-012,捷運,頭前庄站,頭前庄駅,環状線,頭前庄駅,新北市,25.039862,121.460479,10884,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 跨線轉乘統計可能重疊，勿視為不重複人數。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-013,捷運,幸福站,幸福駅,環状線,幸福駅,新北市,25.049984,121.45998,8419,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-Y-014,捷運,新北產業園區站,新北産業園区駅,環状線,新北産業園区駅,新北市,25.061548,121.459926,13168,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-001,捷運,頂埔站,頂埔駅,三鶯線,頂埔駅,新北市,24.959722,121.419444,14204,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-002,捷運,媽祖田站,媽祖田駅,三鶯線,媽祖田駅,新北市,24.953341,121.411872,1102,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-003,捷運,長壽山站,長寿山駅,三鶯線,長寿山駅,新北市,24.944376,121.402946,500,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-004,捷運,橫溪站,横渓駅,三鶯線,横渓駅,新北市,24.937182,121.390407,730,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-005,捷運,龍埔站,竜埔駅,三鶯線,竜埔駅,新北市,24.939689,121.382542,422,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-006,捷運,三峽站,三峡駅,三鶯線,三峡駅,新北市,24.939323,121.376066,5575,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-007,捷運,臺北大學站,台北大学駅,三鶯線,台北大学駅,新北市,24.93905,121.367073,5779,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-008,捷運,鶯歌車站,鶯歌駅,三鶯線,鶯歌駅,新北市,24.953253,121.356482,5681,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-009,捷運,陶瓷老街站,陶瓷老街駅,三鶯線,陶瓷老街駅,新北市,24.952578,121.349486,4025,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-010,捷運,國華站,国華駅,三鶯線,国華駅,新北市,24.955342,121.342194,1504,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-011,捷運,永吉公園站,永吉公園駅,三鶯線,永吉公園駅,新北市,24.960838,121.334432,1039,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-LB-012,捷運,鶯桃福德站,鶯桃福徳駅,三鶯線,鶯桃福徳駅,新北市,24.966833,121.329972,1810,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+NTMC-V-001,輕軌,紅樹林站,紅樹林駅,淡海軽軌,紅樹林駅,新北市,25.1541029,121.4590019,15793,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/紅樹林站
+NTMC-V-002,輕軌,竿蓁林站,竿蓁林駅,淡海軽軌,竿蓁林駅,新北市,25.15972,121.45194,1998,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/竿蓁林站
+NTMC-V-003,輕軌,淡金鄧公站,淡金鄧公駅,淡海軽軌,淡金鄧公駅,新北市,25.1690397,121.4608406,184,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡金鄧公站
+NTMC-V-004,輕軌,淡江大學站,淡江大学駅,淡海軽軌,淡江大学駅,新北市,25.1774808,121.4557127,1477,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡江大學站
+NTMC-V-005,輕軌,淡金北新站,淡金北新駅,淡海軽軌,淡金北新駅,新北市,25.18361,121.45056,2034,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡金北新站
+NTMC-V-006,輕軌,新市一路站,新市一路駅,淡海軽軌,新市一路駅,新北市,25.1838978,121.4481232,2283,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/新市一路站
+NTMC-V-007,輕軌,淡水行政中心站,淡水行政中心駅,淡海軽軌,淡水行政中心駅,新北市,25.1889533,121.4445041,2770,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡水行政中心站
+NTMC-V-008,輕軌,濱海義山站,浜海義山駅,淡海軽軌,浜海義山駅,新北市,25.1897306,121.4373806,3076,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/濱海義山站
+NTMC-V-009,輕軌,濱海沙崙站,浜海沙崙駅,淡海軽軌,浜海沙崙駅,新北市,25.1905,121.431694,1672,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/濱海沙崙站
+NTMC-V-010,輕軌,淡海新市鎮站,淡海新市鎮駅,淡海軽軌,淡海新市鎮駅,新北市,25.195667,121.432472,387,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡海新市鎮站
+NTMC-V-011,輕軌,崁頂站,崁頂駅,淡海軽軌,崁頂駅,新北市,25.2009439,121.4346139,1095,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/崁頂站 (新北市)
+NTMC-V-012,輕軌,淡水漁人碼頭站,淡水漁人碼頭駅,淡海軽軌,淡水漁人碼頭駅,新北市,25.1820582,121.4186723,1945,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/淡水漁人碼頭站
+NTMC-V-013,輕軌,沙崙站,沙崙駅,淡海軽軌,沙崙駅（淡水）,新北市,25.18745,121.4171889,504,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/沙崙站 (新北市)
+NTMC-V-014,輕軌,台北海洋大學站,台北海洋大学駅,淡海軽軌,台北海洋大学駅,新北市,25.1911611,121.426285,727,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/臺北海洋大學站
+NTMC-K-001,輕軌,雙城站,双城駅,安坑軽軌,双城駅,新北市,24.946444,121.489778,471,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/雙城站
+NTMC-K-002,輕軌,玫瑰中國城站,玫瑰中国城駅,安坑軽軌,玫瑰中国城駅,新北市,24.95075,121.4938889,989,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/玫瑰中國城站
+NTMC-K-003,輕軌,台北小城站,台北小城駅,安坑軽軌,台北小城駅,新北市,24.9536939,121.4993331,475,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/台北小城站
+NTMC-K-004,輕軌,耕莘安康院區站,耕莘安康院区駅,安坑軽軌,耕莘安康院区駅,新北市,24.9544719,121.505,666,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/耕莘安康院區站
+NTMC-K-005,輕軌,景文科大站,景文科大駅,安坑軽軌,景文科大駅,新北市,24.9555831,121.5104719,1041,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/景文科大站
+NTMC-K-006,輕軌,安康站,安康駅,安坑軽軌,安康駅,新北市,24.9651669,121.5171669,1284,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/安康站 (新北市)
+NTMC-K-007,輕軌,陽光運動公園站,陽光運動公園駅,安坑軽軌,陽光運動公園駅,新北市,24.9723331,121.5195281,917,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/陽光運動公園站
+NTMC-K-008,輕軌,新和國小站,新和国小駅,安坑軽軌,新和国小駅,新北市,24.9834719,121.5186669,1658,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 座標 https://zh.wikipedia.org/wiki/新和國小站
+NTMC-K-009,輕軌,十四張站,十四張駅,安坑軽軌,十四張駅,新北市,24.984333,121.527698,5492,2026-09,https://www.ptt.cc/bbs/MRT/M.1797428222.A.A4B.html,新北市交通局月報二次彙整，日均進出人次。 採環狀線共站位置。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/ntmc.station.json
+TYMC-001,捷運,台北車站,台北駅,桃園機場捷運,台北駅,台北市,25.04869,121.51428,58703,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-002,捷運,三重站,三重駅,桃園機場捷運,三重駅,新北市,25.0548,121.48273,11594,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-003,捷運,新北產業園區站,新北産業園区駅,桃園機場捷運,新北産業園区駅,新北市,25.06171,121.45918,17902,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-004,捷運,新莊副都心站,新荘副都心駅,桃園機場捷運,新荘副都心駅,新北市,25.05924,121.44561,6839,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-005,捷運,泰山站,泰山駅,桃園機場捷運,泰山駅,新北市,25.05321,121.43943,4959,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-006,捷運,泰山貴和站,泰山貴和駅,桃園機場捷運,泰山貴和駅,新北市,25.03321,121.42262,6213,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-007,捷運,體育大學站,体育大学駅,桃園機場捷運,体育大学駅,桃園市,25.04124,121.38543,15725,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-008,捷運,長庚醫院站,長庚医院駅,桃園機場捷運,長庚医院駅,桃園市,25.06053,121.37073,22043,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-009,捷運,林口站,林口駅,桃園機場捷運,林口駅,新北市,25.0658,121.36134,13486,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-010,捷運,山鼻站,山鼻駅,桃園機場捷運,山鼻駅,桃園市,25.0808,121.28476,7610,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-011,捷運,坑口站,坑口駅,桃園機場捷運,坑口駅,桃園市,25.08646,121.26637,2785,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-012,捷運,機場第一航廈站,機場第一航廈駅,桃園機場捷運,機場第一航廈駅,桃園市,25.0814,121.23783,24768,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-013,捷運,機場第二航廈站,機場第二航廈駅,桃園機場捷運,機場第二航廈駅,桃園市,25.07735,121.23213,23579,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-014,捷運,機場旅館站,機場旅館駅,桃園機場捷運,機場旅館駅,桃園市,25.07007,121.22142,2279,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-015,捷運,大園站,大園駅,桃園機場捷運,大園駅,桃園市,25.05595,121.21048,5016,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-016,捷運,橫山站,横山駅,桃園機場捷運,横山駅,桃園市,25.03665,121.21556,903,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-017,捷運,領航站,領航駅,桃園機場捷運,領航駅,桃園市,25.02417,121.22095,3116,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-018,捷運,高鐵桃園站,高鐵桃園駅,桃園機場捷運,高鉄桃園駅,桃園市,25.01374,121.21406,24572,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-019,捷運,桃園體育園區站,桃園体育園区駅,桃園機場捷運,桃園体育園区駅,桃園市,25.00199,121.20349,6643,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-020,捷運,興南站,興南駅,桃園機場捷運,興南駅,桃園市,24.98025,121.21627,760,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-021,捷運,環北站,環北駅,桃園機場捷運,環北駅,桃園市,24.96722,121.22114,4545,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TYMC-022,捷運,老街溪站,老街渓駅,桃園機場捷運,老街渓駅,桃園市,24.95823,121.21936,9337,2026-09,https://www.tymetro.com.tw/tymetro-new/upload/file/20261020_170259_doc_510.pdf,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tymc.station.json
+TMRT-001,捷運,北屯總站,北屯総駅,緑線,北屯総駅,台中市,24.18913,120.70864,2150,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-002,捷運,舊社站,旧社駅,緑線,旧社駅,台中市,24.18228,120.70729,2633,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-003,捷運,松竹站,松竹駅,緑線,松竹駅,台中市,24.1808,120.70145,6711,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-004,捷運,四維國小站,四維国小駅,緑線,四維国小駅,台中市,24.17124,120.69329,4178,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-005,捷運,文心崇德站,文心崇徳駅,緑線,文心崇徳駅,台中市,24.17219,120.68486,7068,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-006,捷運,文心中清站,文心中清駅,緑線,文心中清駅,台中市,24.17368,120.67059,6995,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-007,捷運,文華高中站,文華高中駅,緑線,文華高中駅,台中市,24.17141,120.66045,5040,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-008,捷運,文心櫻花站,文心桜花駅,緑線,文心桜花駅,台中市,24.16763,120.65367,3914,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-009,捷運,市政府站,市政府駅,緑線,市政府駅（台中市）,台中市,24.16199,120.64903,12605,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-010,捷運,水安宮站,水安宮駅,緑線,水安宮駅,台中市,24.15311,120.64668,6174,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-011,捷運,文心森林公園站,文心森林公園駅,緑線,文心森林公園駅,台中市,24.1454,120.6466,4828,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-012,捷運,南屯站,南屯駅,緑線,南屯駅,台中市,24.1405,120.6466,3855,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-013,捷運,豐樂公園站,豊楽公園駅,緑線,豊楽公園駅,台中市,24.1326,120.64635,4973,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-014,捷運,大慶站,大慶駅,緑線,大慶駅,台中市,24.1191,120.6476,6996,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-015,捷運,九張犁站,九張犁駅,緑線,九張犁駅,台中市,24.1145,120.6401,59,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-016,捷運,九德站,九徳駅,緑線,九徳駅,台中市,24.11104,120.63448,3722,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-017,捷運,烏日站,烏日駅,緑線,烏日駅,台中市,24.1089,120.6249,1473,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+TMRT-018,捷運,高鐵臺中站,高鐵台中駅,緑線,高鉄台中駅,台中市,24.11011,120.61405,19291,2026-09,https://data.gov.tw/dataset/175718,全月進出人次合計除以30，四捨五入。 座標 https://github.com/melixyen/rocptx/blob/master/src/datax/tmrt.station.json
+KRTC-001,捷運,小港站,小港駅,紅線,小港駅,高雄市,22.5648119,120.3538521,15906,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-002,捷運,高雄國際機場站,高雄国際機場駅,紅線,高雄国際機場駅,高雄市,22.5701123,120.3421469,8310,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-003,捷運,草衙站,草衙駅,紅線,草衙駅,高雄市,22.5803509,120.3284408,10138,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-004,捷運,前鎮高中站,前鎮高中駅,紅線,前鎮高中駅,高雄市,22.5885383,120.3219713,9464,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-005,捷運,凱旋站,凱旋駅,紅線,凱旋駅,高雄市,22.5968391,120.3151478,12041,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-006,捷運,獅甲站,獅甲駅,紅線,獅甲駅,高雄市,22.6058328,120.307702,7730,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-007,捷運,三多商圈站,三多商圏駅,紅線,三多商圏駅,高雄市,22.6138354,120.3046764,22537,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-008,捷運,中央公園站,中央公園駅,紅線,中央公園駅,高雄市,22.6245709,120.3006424,14687,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-009,捷運,高雄車站,高雄駅,紅線,高雄駅,高雄市,22.6396626,120.3027023,33556,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-010,捷運,後驛站,後驛駅,紅線,後驛駅,高雄市,22.6482969,120.3033675,11832,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-011,捷運,凹子底站,凹子底駅,紅線,凹子底駅,高雄市,22.6571882,120.3030886,19234,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-012,捷運,巨蛋站,巨蛋駅,紅線,巨蛋駅,高雄市,22.6665739,120.3028955,28289,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-013,捷運,生態園區站,生態園区駅,紅線,生態園区駅,高雄市,22.6768103,120.3066935,9979,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-014,捷運,左營站,左營駅,紅線,左営駅,高雄市,22.688016,120.3095473,42928,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-015,捷運,世運站,世運駅,紅線,世運駅,高雄市,22.7021703,120.3025307,2849,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-016,捷運,油廠國小站,油廠国小駅,紅線,油廠国小駅,高雄市,22.7084848,120.3023161,9922,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-017,捷運,楠梓科技園區站,楠梓科技園区駅,紅線,楠梓科技園区駅,高雄市,22.7186389,120.3072728,12060,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-018,捷運,後勁站,後勁駅,紅線,後勁駅,高雄市,22.7229141,120.3163923,4781,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-019,捷運,都會公園站,都会公園駅,紅線,都会公園駅,高雄市,22.7293266,120.3210486,7864,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-020,捷運,青埔站,青埔駅,紅線,青埔駅,高雄市,22.744664,120.3177012,4026,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-021,捷運,橋頭糖廠站,橋頭糖廠駅,紅線,橋頭糖廠駅,高雄市,22.7533907,120.3146113,2161,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-022,捷運,橋頭火車站,橋頭駅,紅線,橋頭駅,高雄市,22.7604547,120.310985,4751,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-023,捷運,岡山高醫站,岡山高医駅,紅線,岡山高医駅,高雄市,22.78058,120.30165,8790,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-024,捷運,岡山車站,岡山駅,紅線,岡山駅,高雄市,22.79274,120.29906,9252,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/171509
+KRTC-025,捷運,哈瑪星站,哈瑪星駅,橘線,哈瑪星駅,高雄市,22.6215405,120.2745284,9534,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-026,捷運,鹽埕埔站,塩埕埔駅,橘線,塩埕埔駅,高雄市,22.6235014,120.2837767,8792,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-027,捷運,前金站,前金駅,橘線,前金駅,高雄市,22.6289877,120.2949347,7216,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-028,捷運,美麗島站,美麗島駅,紅線・橘線,美麗島駅,高雄市,22.631386,120.301951,19999,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-029,捷運,信義國小站,信義国小駅,橘線,信義国小駅,高雄市,22.6307305,120.3116502,6685,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-030,捷運,文化中心站,文化中心駅,橘線,文化中心駅,高雄市,22.6303939,120.3174438,6789,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-031,捷運,五塊厝站,五塊厝駅,橘線,五塊厝駅,高雄市,22.6295224,120.3277005,5047,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-032,捷運,苓雅運動園區站,苓雅運動園区駅,橘線,苓雅運動園区駅,高雄市,22.6272249,120.3346313,3909,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-033,捷運,衛武營站,衛武営駅,橘線,衛武営駅,高雄市,22.6250859,120.3410901,5792,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-034,捷運,鳳山西站(高雄市議會),鳳山西（高雄市議会）駅,橘線,鳳山西（高雄市議会）駅,高雄市,22.6253037,120.3483428,5229,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-035,捷運,鳳山站,鳳山駅,橘線,鳳山駅（高雄捷運）,高雄市,22.6259772,120.3553595,3600,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-036,捷運,大東站,大東駅,橘線,大東駅,高雄市,22.625383,120.3632344,4173,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-037,捷運,鳳山國中站,鳳山国中駅,橘線,鳳山国中駅,高雄市,22.6248878,120.3724827,4247,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KRTC-038,捷運,大寮站,大寮駅,橘線,大寮駅,高雄市,22.6223922,120.389799,6896,2026-09,https://www.ptt.cc/bbs/MRT/M.1792075165.A.5BC.html,高雄市政府統計資料二次彙整，日均進出人次。 座標 https://data.gov.tw/dataset/102187
+KLRT-001,輕軌,籬仔內站,籬仔内駅,高雄環状軽軌,籬仔内駅,高雄市,22.6046547,120.3246512,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-002,輕軌,凱旋瑞田站,凱旋瑞田駅,高雄環状軽軌,凱旋瑞田駅,高雄市,22.5995071,120.3197511,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-003,輕軌,前鎮之星站,前鎮之星駅,高雄環状軽軌,凱旋駅,高雄市,22.5954767,120.3153478,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 與凱旋駅為站外轉乘。 座標 https://data.gov.tw/dataset/102183
+KLRT-004,輕軌,凱旋中華站,凱旋中華駅,高雄環状軽軌,凱旋中華駅,高雄市,22.5936295,120.310496,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-005,輕軌,夢時代站,夢時代駅,高雄環状軽軌,夢時代駅,高雄市,22.5948593,120.3049849,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-006,輕軌,經貿園區站,経貿園区駅,高雄環状軽軌,経貿園区駅,高雄市,22.6009345,120.3026403,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-007,輕軌,軟體園區站,軟体園区駅,高雄環状軽軌,軟体園区駅,高雄市,22.6056585,120.3008122,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-008,輕軌,高雄展覽館站,高雄展覧館駅,高雄環状軽軌,高雄展覧館駅,高雄市,22.6101078,120.2980026,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-009,輕軌,旅運中心站,旅運中心駅,高雄環状軽軌,旅運中心駅,高雄市,22.6115998,120.2934187,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-010,輕軌,光榮碼頭站,光栄碼頭駅,高雄環状軽軌,光栄碼頭駅,高雄市,22.6167276,120.2931869,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-011,輕軌,真愛碼頭站,真愛碼頭駅,高雄環状軽軌,真愛碼頭駅,高雄市,22.61929,120.2894459,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-012,輕軌,駁二大義站,駁二大義駅,高雄環状軽軌,駁二大義駅,高雄市,22.6185377,120.2841808,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-013,輕軌,駁二蓬萊站,駁二蓬莱駅,高雄環状軽軌,駁二蓬莱駅,高雄市,22.6204699,120.2799125,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-014,輕軌,哈瑪星站,哈瑪星駅,高雄環状軽軌,哈瑪星駅,高雄市,22.6215919,120.2758292,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-015,輕軌,壽山公園(金馬賓館當代美術館)站,寿山公園（金馬賓館当代美術館）駅,高雄環状軽軌,寿山公園（金馬賓館当代美術館）駅,高雄市,22.62654,120.2786,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-016,輕軌,文武聖殿站,文武聖殿駅,高雄環状軽軌,文武聖殿駅,高雄市,22.62959,120.2807,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-017,輕軌,鼓山區公所站,鼓山区公所駅,高雄環状軽軌,鼓山区公所駅,高雄市,22.6359,120.2826,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-018,輕軌,鼓山站,鼓山駅,高雄環状軽軌,鼓山駅,高雄市,22.642009,120.2810928,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-019,輕軌,馬卡道站,馬卡道駅,高雄環状軽軌,馬卡道駅,高雄市,22.6470528,120.2814855,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-020,輕軌,臺鐵美術館站,台鉄美術館駅,高雄環状軽軌,台鉄美術館駅,高雄市,22.6521175,120.2817916,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-021,輕軌,內惟藝術中心站,内惟芸術中心駅,高雄環状軽軌,内惟芸術中心駅,高雄市,22.6550007,120.2828856,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-022,輕軌,美術館站,美術館駅,高雄環状軽軌,美術館駅（軽軌）,高雄市,22.6550461,120.2872437,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-023,輕軌,聯合醫院站,連合医院駅,高雄環状軽軌,連合医院駅,高雄市,22.654806,120.2909322,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-024,輕軌,龍華國小站,竜華国小駅,高雄環状軽軌,竜華国小駅,高雄市,22.6544741,120.2946752,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-025,輕軌,愛河之心站,愛河之心駅,高雄環状軽軌,凹子底駅,高雄市,22.6561621,120.3032829,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 與凹子底駅為站外轉乘。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-026,輕軌,新上國小站,新上国小駅,高雄環状軽軌,新上国小駅,高雄市,22.6566268,120.3087939,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-027,輕軌,大順民族站,大順民族駅,高雄環状軽軌,大順民族駅,高雄市,22.6554564,120.3154569,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-028,輕軌,灣仔內(大順鼎山)站,湾仔内（大順鼎山）駅,高雄環状軽軌,湾仔内（大順鼎山）駅,高雄市,22.6535557,120.3188905,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-029,輕軌,高雄高工站,高雄高工駅,高雄環状軽軌,高雄高工駅,高雄市,22.6497707,120.3241754,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-030,輕軌,樹德家商站,樹徳家商駅,高雄環状軽軌,樹徳家商駅,高雄市,22.6437605,120.3263802,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-031,輕軌,科工館站,科工館駅,高雄環状軽軌,科工館駅,高雄市,22.6369786,120.3271869,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-032,輕軌,聖功醫院(道明中學)站,聖功医院（道明中学）駅,高雄環状軽軌,聖功医院（道明中学）駅,高雄市,22.6327946,120.3256104,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標取雙向月台中心點。 座標 https://data.gov.tw/dataset/102183
+KLRT-033,輕軌,凱旋公園站,凱旋公園駅,高雄環状軽軌,凱旋公園駅,高雄市,22.62945,120.32283,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-034,輕軌,衛生局站,衛生局駅,高雄環状軽軌,衛生局駅,高雄市,22.6252,120.32368,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-035,輕軌,五權國小站,五権国小駅,高雄環状軽軌,五権国小駅,高雄市,22.62121,120.32519,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-036,輕軌,凱旋武昌站,凱旋武昌駅,高雄環状軽軌,凱旋武昌駅,高雄市,22.616931,120.32685,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-037,輕軌,凱旋二聖站,凱旋二聖駅,高雄環状軽軌,凱旋二聖駅,高雄市,22.612526,120.327175,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
+KLRT-038,輕軌,輕軌機廠站,軽軌機廠駅,高雄環状軽軌,軽軌機廠駅,高雄市,22.608503,120.326069,,2026-09,https://corp.krtc.com.tw/News/statistics_more?id=6606156aaf674d7b96f4be3068663a6b,該月僅查得全線運量，無分站進出人次，留空。 座標 https://data.gov.tw/dataset/102183
